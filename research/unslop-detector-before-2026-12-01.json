@@ -1,0 +1,587 @@
+{
+  "version": 1,
+  "filesScanned": 34,
+  "unreadable": [],
+  "findings": [
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "app/en/agentic-ready/page.tsx",
+      "line": 195,
+      "snippet": "<p className='mt-2 text-2xl font-extrabold text-transparent bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text'>",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "app/en/agentic-ready/page.tsx",
+      "line": 209,
+      "snippet": "<p className='mt-2 text-2xl font-extrabold text-transparent bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text'>",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "app/en/pricing/page.tsx",
+      "line": 202,
+      "snippet": "<p className='mt-2 bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text text-2xl font-extrabold text-transparent'>",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "app/fr/agentic-ready/page.tsx",
+      "line": 201,
+      "snippet": "<p className='mt-2 text-2xl font-extrabold text-transparent bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text'>",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "app/fr/agentic-ready/page.tsx",
+      "line": 215,
+      "snippet": "<p className='mt-2 text-2xl font-extrabold text-transparent bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text'>",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "app/fr/consultant-ia-bordeaux/page.tsx",
+      "line": 179,
+      "snippet": "<span className=\"bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text text-sm font-semibold text-transparent whites",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "app/fr/tarifs/page.tsx",
+      "line": 240,
+      "snippet": "<p className=\"mt-2 bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text text-2xl font-extrabold text-transparent\">",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "app/globals.css",
+      "line": 179,
+      "snippet": "-webkit-background-clip: text;",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "app/globals.css",
+      "line": 181,
+      "snippet": "background-clip: text;",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/[locale]/blog/[slug]/page.tsx",
+      "line": 201,
+      "snippet": "className=\"inline-block bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:-translate-y-0.5 trans",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/[locale]/blog/page.tsx",
+      "line": 79,
+      "snippet": "<p className=\"text-[#e07b39] font-semibold uppercase tracking-wide text-sm mb-3\">",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/[locale]/blog/page.tsx",
+      "line": 120,
+      "snippet": "className=\"inline-block mt-6 bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:-translate-y-0.5 ",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/[locale]/blog/page.tsx",
+      "line": 130,
+      "snippet": "className=\"bg-[#111a11] border border-[#2a3a2a] rounded-2xl p-8 hover:border-[#e07b39] transition-all\"",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/[locale]/book/page.tsx",
+      "line": 88,
+      "snippet": "<p className=\"text-[#e07b39] font-medium text-sm tracking-widest uppercase mb-4\">",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/[locale]/financer-son-projet-ia/page.tsx",
+      "line": 160,
+      "snippet": "<span className=\"w-1.5 h-1.5 rounded-full bg-[#e07b39]\" />",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/[locale]/financer-son-projet-ia/page.tsx",
+      "line": 276,
+      "snippet": "className=\"inline-block bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:-translate-y-0.5 trans",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/[locale]/livre/page.tsx",
+      "line": 80,
+      "snippet": "<p className=\"text-[#e07b39] font-medium text-sm tracking-widest uppercase mb-4\">",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/[locale]/livre/page.tsx",
+      "line": 96,
+      "snippet": "<span className=\"w-2 h-2 rounded-full bg-[#e07b39] animate-pulse\" />",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "decorative-pulse",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/[locale]/livre/page.tsx",
+      "line": 96,
+      "snippet": "<span className=\"w-2 h-2 rounded-full bg-[#e07b39] animate-pulse\" />",
+      "message": "Pulsing or pinging element that is not a loading skeleton.",
+      "fix": "Animate only what is live or loading. Remove looping motion from badges, dots, and buttons."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/[locale]/livre/page.tsx",
+      "line": 96,
+      "snippet": "<span className=\"w-2 h-2 rounded-full bg-[#e07b39] animate-pulse\" />",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/[locale]/page.tsx",
+      "line": 131,
+      "snippet": "<span className=\"w-1.5 h-1.5 rounded-full bg-[#e07b39] animate-pulse\" />",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "decorative-pulse",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/[locale]/page.tsx",
+      "line": 131,
+      "snippet": "<span className=\"w-1.5 h-1.5 rounded-full bg-[#e07b39] animate-pulse\" />",
+      "message": "Pulsing or pinging element that is not a loading skeleton.",
+      "fix": "Animate only what is live or loading. Remove looping motion from badges, dots, and buttons."
+    },
+    {
+      "rule": "reduced-motion",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/[locale]/page.tsx",
+      "line": 131,
+      "snippet": "<span className=\"w-1.5 h-1.5 rounded-full bg-[#e07b39] animate-pulse\" />",
+      "message": "Animation with no prefers-reduced-motion fallback (first use in this file).",
+      "fix": "Add a @media (prefers-reduced-motion: reduce) fallback, guard the class with a motion-reduce: variant, or check useReducedMotion() / AccessibilityInfo in JS."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/[locale]/page.tsx",
+      "line": 393,
+      "snippet": "<p className=\"text-xs text-[#5a554d] uppercase tracking-wider\">",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "emoji-icon",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/api/newsletter/route.ts",
+      "line": 33,
+      "snippet": "? 'Bienvenue dans La Veille IA Décideurs 🔥'",
+      "message": "Emoji in interface text, often standing in for an icon.",
+      "fix": "Use the platform icon set (SF Symbols, Material Symbols) with an accessibility label, or drop it."
+    },
+    {
+      "rule": "emoji-icon",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/api/newsletter/route.ts",
+      "line": 34,
+      "snippet": ": 'Welcome to the ExpertsIA Newsletter 🔥',",
+      "message": "Emoji in interface text, often standing in for an icon.",
+      "fix": "Use the platform icon set (SF Symbols, Material Symbols) with an accessibility label, or drop it."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/en/agentic-commerce/page.tsx",
+      "line": 183,
+      "snippet": "<span className='w-1.5 h-1.5 rounded-full bg-[#e07b39]' />",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/en/agentic-commerce/page.tsx",
+      "line": 195,
+      "snippet": "className='inline-block rounded-lg bg-[#e07b39] px-6 py-3 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/en/agentic-commerce/page.tsx",
+      "line": 311,
+      "snippet": "className='inline-block bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:-translate-y-0.5 trans",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/en/agentic-ready/page.tsx",
+      "line": 114,
+      "snippet": "<p className='text-[#e07b39] font-semibold uppercase tracking-wide text-sm'>New revenue channel</p>",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/en/agentic-ready/page.tsx",
+      "line": 207,
+      "snippet": "<div className='flex flex-col rounded-2xl border border-[#e07b39] bg-[#111a11] p-8 shadow-lg shadow-[#e07b39]/10'>",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/en/agentic-ready/page.tsx",
+      "line": 243,
+      "snippet": "className='mt-6 inline-block rounded-lg bg-[#e07b39] px-8 py-4 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 trans",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/en/pricing/page.tsx",
+      "line": 174,
+      "snippet": "<p className='text-[#e07b39] font-semibold uppercase tracking-wide text-sm'>Offers and pricing</p>",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/en/pricing/page.tsx",
+      "line": 192,
+      "snippet": "? 'border-[#e07b39] bg-[#111a11] shadow-lg shadow-[#e07b39]/10'",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/en/pricing/page.tsx",
+      "line": 215,
+      "snippet": "className='mt-6 inline-block rounded-lg bg-[#e07b39] px-5 py-3 text-center font-semibold text-[#0a0f0a] hover:-translate",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/en/pricing/page.tsx",
+      "line": 244,
+      "snippet": "className='mt-6 inline-block rounded-lg bg-[#e07b39] px-6 py-3 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 trans",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/fr/agentic-ready/page.tsx",
+      "line": 119,
+      "snippet": "<p className='text-[#e07b39] font-semibold uppercase tracking-wide text-sm'>Nouveau canal de revenus</p>",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/fr/agentic-ready/page.tsx",
+      "line": 213,
+      "snippet": "<div className='flex flex-col rounded-2xl border border-[#e07b39] bg-[#111a11] p-8 shadow-lg shadow-[#e07b39]/10'>",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/fr/agentic-ready/page.tsx",
+      "line": 249,
+      "snippet": "className='mt-6 inline-block rounded-lg bg-[#e07b39] px-8 py-4 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 trans",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/fr/commerce-agentique/page.tsx",
+      "line": 184,
+      "snippet": "<span className='w-1.5 h-1.5 rounded-full bg-[#e07b39]' />",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/fr/commerce-agentique/page.tsx",
+      "line": 196,
+      "snippet": "className='inline-block rounded-lg bg-[#e07b39] px-6 py-3 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/fr/commerce-agentique/page.tsx",
+      "line": 312,
+      "snippet": "className='inline-block bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:-translate-y-0.5 trans",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/fr/consultant-ia-bordeaux/page.tsx",
+      "line": 151,
+      "snippet": "<p className=\"text-[#e07b39] font-semibold uppercase tracking-wide text-sm\">Bordeaux · Nouvelle-Aquitaine</p>",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/fr/consultant-ia-bordeaux/page.tsx",
+      "line": 227,
+      "snippet": "className=\"mt-6 inline-block rounded-lg bg-[#e07b39] px-8 py-3 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 trans",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/fr/consultant-ia-bordeaux/page.tsx",
+      "line": 256,
+      "snippet": "<h3 className=\"mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f5f0e8]\">Contact</h3>",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/fr/consultant-ia-bordeaux/page.tsx",
+      "line": 269,
+      "snippet": "<h3 className=\"mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f5f0e8]\">Explorer</h3>",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/fr/tarifs/page.tsx",
+      "line": 212,
+      "snippet": "<p className=\"text-[#e07b39] font-semibold uppercase tracking-wide text-sm\">Offres et tarifs</p>",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/fr/tarifs/page.tsx",
+      "line": 230,
+      "snippet": "? 'border-[#e07b39] bg-[#111a11] shadow-lg shadow-[#e07b39]/10'",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/fr/tarifs/page.tsx",
+      "line": 253,
+      "snippet": "className=\"mt-6 inline-block rounded-lg bg-[#e07b39] px-5 py-3 text-center font-semibold text-[#0a0f0a] hover:-translate",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/fr/tarifs/page.tsx",
+      "line": 282,
+      "snippet": "className=\"mt-6 inline-block rounded-lg bg-[#e07b39] px-6 py-3 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 trans",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "transition-all",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/globals.css",
+      "line": 153,
+      "snippet": "transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);",
+      "message": "Transition on every property (first use in this file).",
+      "fix": "Name the properties: transition-colors, or transition-[transform,opacity]. Never animate width, height, top, or left."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/globals.css",
+      "line": 162,
+      "snippet": ".btn-primary:hover {",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "glow-shadow",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "app/globals.css",
+      "line": 164,
+      "snippet": "box-shadow:",
+      "message": "Colored glow shadow.",
+      "fix": "Shadows carry depth, not color: use the platform elevation or a soft neutral shadow, or remove it."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/globals.css",
+      "line": 212,
+      "snippet": ".service-card:hover {",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "app/globals.css",
+      "line": 249,
+      "snippet": ".industry-card:hover {",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "components/SiteFooter.tsx",
+      "line": 25,
+      "snippet": "<h3 className=\"mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f5f0e8]\">",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "components/SiteFooter.tsx",
+      "line": 37,
+      "snippet": "<h3 className=\"mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f5f0e8]\">",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "hover-scale",
+      "family": "motion",
+      "severity": "minor",
+      "file": "components/SiteNav.tsx",
+      "line": 47,
+      "snippet": "className=\"rounded-lg bg-[#e07b39] px-5 py-2 text-sm font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition-tran",
+      "message": "Cards that grow on hover.",
+      "fix": "Show hover with a quick color or surface change. Keep scale for a small press-down on buttons."
+    }
+  ]
+}
