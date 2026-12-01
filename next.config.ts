@@ -4,6 +4,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: '/fr/atelier',
+        destination: '/fr/atelier-audit-ia',
+        permanent: true,
+      },
+      {
         source: '/',
         has: [
           {

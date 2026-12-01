@@ -5,6 +5,7 @@ import {
   Check, ArrowRight, Clock, ShieldCheck, MapPin,
 } from 'lucide-react';
 import Logo from '@/components/Logo';
+import MobileMenu from '@/components/MobileMenu';
 import ContactForm from '@/components/ContactForm';
 import NewsletterCapture from '@/components/NewsletterCapture';
 import { dictionaries, type Locale } from '@/lib/dictionaries';
@@ -80,6 +81,30 @@ export default async function Home({
     })),
   };
 
+  // Nav de la home : 6 liens, communs à la rangée bureau et au menu mobile.
+  // Le contact reste accessible par le CTA « Discutons » ; Secteurs et Agentic-ready
+  // restent atteignables par le footer et les pages offre.
+  const navItems: { href: string; label: string; highlight?: boolean }[] = [
+    { href: '#approach', label: t.nav.approach },
+    { href: '#services', label: t.nav.services },
+    { href: `/${locale}/blog`, label: 'Blog' },
+    ...(locale === 'fr'
+      ? [
+          { href: '/fr/tarifs', label: 'Tarifs' },
+          { href: '/fr/financer-son-projet-ia', label: 'Financement IA', highlight: true },
+          { href: '/fr/commerce-agentique', label: 'Commerce agentique' },
+        ]
+      : [
+          { href: '#industries', label: t.nav.industries },
+          { href: '/en/agentic-commerce', label: 'Agentic commerce' },
+          { href: '/en/agentic-ready', label: 'Agent-ready' },
+        ]),
+  ];
+  const languageItem = {
+    href: t.nav.languageSwitchHref,
+    label: locale === 'fr' ? 'English version' : 'Version française',
+  };
+
   return (
     <div className="min-h-screen relative">
       <script
@@ -89,33 +114,38 @@ export default async function Home({
       {/* Noise texture overlay */}
       <div className="noise-overlay" aria-hidden="true" />
 
-      {/* Navigation */}
-      <nav className="sticky top-0 z-50 flex justify-between items-center px-6 md:px-[60px] py-4 bg-[rgba(10,15,10,0.72)] backdrop-blur-[20px] border-b border-[#1e2a1e]/60">
-        <Logo />
-        <ul className="hidden md:flex gap-8 list-none items-center">
-          <li><a href="#approach" className="nav-link">{t.nav.approach}</a></li>
-          <li><a href="#services" className="nav-link">{t.nav.services}</a></li>
-          <li><a href="#industries" className="nav-link">{t.nav.industries}</a></li>
-          <li><a href={`/${locale}/blog`} className="nav-link">{locale === 'fr' ? 'Blog' : 'Blog'}</a></li>
-          {locale === 'fr' && (
-            <li><a href="/fr/tarifs" className="nav-link">Tarifs</a></li>
-          )}
-          {locale === 'fr' && (
-            <li><a href="/fr/financer-son-projet-ia" className="nav-link text-[#e07b39]">Financement IA</a></li>
-          )}
-          <li><a href={locale === 'fr' ? '/fr/commerce-agentique' : '/en/agentic-commerce'} className="nav-link">{locale === 'fr' ? 'Commerce agentique' : 'Agentic commerce'}</a></li>
-          <li><a href={locale === 'fr' ? '/fr/agentic-ready' : '/en/agentic-ready'} className="nav-link">{locale === 'fr' ? 'Agentic-ready' : 'Agent-ready'}</a></li>
-          <li><a href="#contact" className="nav-link">{t.nav.contact}</a></li>
+      {/* Navigation : 6 liens en bureau (lg), menu mobile en dessous. */}
+      <nav
+        className="sticky top-0 z-50 flex justify-between items-center gap-3 px-6 md:px-[60px] py-4 bg-[rgba(10,15,10,0.72)] backdrop-blur-[20px] border-b border-[#1e2a1e]/60"
+        aria-label={locale === 'fr' ? 'Navigation principale' : 'Main navigation'}
+      >
+        <Logo wordmarkClass="hidden text-xl font-bold sm:inline" />
+        <ul className="hidden lg:flex gap-4 list-none items-center whitespace-nowrap">
+          {navItems.map((item) => (
+            <li key={item.href}>
+              <a href={item.href} className={`nav-link${item.highlight ? ' text-[#e07b39]' : ''}`}>
+                {item.label}
+              </a>
+            </li>
+          ))}
           <li>
             <a
-              href={t.nav.languageSwitchHref}
+              href={languageItem.href}
               className="text-[#b8b3ab] font-medium text-sm hover:text-[#e07b39] border border-[#2a3a2a]/60 hover:border-[#e07b39]/40 px-2.5 py-1 rounded-md text-xs tracking-wide transition-colors"
             >
               {t.nav.languageSwitch}
             </a>
           </li>
         </ul>
-        <a href="#contact" className="btn-primary">{t.nav.cta}</a>
+        <div className="flex items-center gap-3">
+          <MobileMenu
+            className="lg:hidden"
+            links={[...navItems, languageItem]}
+            openLabel={locale === 'fr' ? 'Ouvrir le menu' : 'Open menu'}
+            closeLabel={locale === 'fr' ? 'Fermer le menu' : 'Close menu'}
+          />
+          <a href="#contact" className="btn-primary">{t.nav.cta}</a>
+        </div>
       </nav>
 
       {/* Hero */}
@@ -298,7 +328,7 @@ export default async function Home({
       <div className="section-divider" aria-hidden="true" />
 
       {/* Contact */}
-      <section id="contact" className="py-16 md:py-20 bg-[#0d130d]/60 relative">
+      <section id="contact" className="py-16 md:py-20 bg-[#0d130d]/60 relative overflow-hidden">
         <div
           className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] pointer-events-none"
           style={{ background: 'radial-gradient(ellipse at center, rgba(224,123,57,0.08) 0%, transparent 70%)', filter: 'blur(40px)' }}
@@ -389,7 +419,7 @@ export default async function Home({
             </div>
           </div>
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-[#7a756d]">{t.footer}</p>
+            <p className="text-sm text-[#8a857d]">{t.footer}</p>
             <p className="text-xs text-[#5a554d] uppercase tracking-wider">
               {locale === 'fr' ? 'Conçu avec précision' : 'Crafted with precision'}
             </p>

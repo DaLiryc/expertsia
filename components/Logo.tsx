@@ -1,4 +1,4 @@
-export default function Logo() {
+export default function Logo({ wordmarkClass = 'text-xl font-bold' }: { wordmarkClass?: string }) {
   return (
     <div className="flex items-center gap-4">
       <svg
@@ -29,7 +29,7 @@ export default function Logo() {
         <line x1="40" y1="20" x2="55" y2="35" stroke="#d4a574" strokeWidth={1.5} />
         <line x1="40" y1="50" x2="55" y2="35" stroke="#d4a574" strokeWidth={1.5} />
       </svg>
-      <span className="text-xl font-bold">
+      <span className={wordmarkClass}>
         Experts
         <span className="text-[#e07b39]">IA</span>
       </span>

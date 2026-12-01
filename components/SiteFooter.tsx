@@ -1,7 +1,37 @@
 import Link from 'next/link';
 
+// Chemins sans préfixe de locale : la locale courante est ajoutée au rendu.
+// enHref = chemin anglais quand il diffère du chemin français ; enHref: null = page FR seulement.
+type FooterLink = {
+  href: string;
+  labelFr: string;
+  labelEn?: string;
+  enHref?: string | null;
+};
+
+const SERVICE_LINKS: FooterLink[] = [
+  { href: '/tarifs', labelFr: 'Tarifs', labelEn: 'Pricing', enHref: '/pricing' },
+  { href: '/consultant-ia-bordeaux', labelFr: 'Consultant IA Bordeaux', enHref: null },
+  { href: '/financer-son-projet-ia', labelFr: 'Financer son projet IA', labelEn: 'Funding' },
+  { href: '/commerce-agentique', labelFr: 'Commerce agentique', labelEn: 'Agentic commerce', enHref: '/agentic-commerce' },
+  { href: '/livre', labelFr: 'Notre livre', labelEn: 'Our book' },
+];
+
+const EXPLORE_LINKS: FooterLink[] = [
+  { href: '/blog', labelFr: 'Blog', labelEn: 'Blog' },
+  { href: '/about', labelFr: 'À propos', labelEn: 'About' },
+  { href: '/book', labelFr: 'Audit gratuit', labelEn: 'Free audit' },
+];
+
+const FOOTER_LINK_CLASS = 'text-[#b8b3ab] hover:text-[#e07b39] transition-colors';
+
 export default function SiteFooter({ locale = 'fr' }: { locale?: string }) {
   const fr = locale === 'fr';
+  const localize = (link: FooterLink) => (fr ? link.href : (link.enHref ?? link.href));
+  const visible = (link: FooterLink) => fr || link.enHref !== null;
+  const services = SERVICE_LINKS.filter(visible);
+  const explore = EXPLORE_LINKS.filter(visible);
+
   return (
     <footer className="border-t border-[#1e2a1e]/60 bg-[#0a0f0a]">
       <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 md:grid-cols-[1fr_auto]">
@@ -14,7 +44,7 @@ export default function SiteFooter({ locale = 'fr' }: { locale?: string }) {
               ? "Conseil IA pour PME et ETI. Audit, automatisation de processus, agents IA et formation. Basés à Bordeaux, interventions dans toute la France."
               : 'AI consulting for SMBs. Audits, process automation, AI agents and training. Based in Bordeaux, working across France.'}
           </p>
-          <p className="mt-4 text-xs text-[#7a756d]">
+          <p className="mt-4 text-xs text-[#8a857d]">
             {fr
               ? 'Fondé par Cyril Marchand · Auteur de « L\'IA pour Commerçants et Artisans »'
               : 'Founded by Cyril Marchand · Author of the AI book for shop owners'}
@@ -26,11 +56,13 @@ export default function SiteFooter({ locale = 'fr' }: { locale?: string }) {
               {fr ? 'Services' : 'Services'}
             </h3>
             <ul className="flex list-none flex-col gap-3 text-sm">
-              <li><a href={fr ? '/fr/tarifs' : '/en/pricing'} className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">{fr ? 'Tarifs' : 'Pricing'}</a></li>
-              <li><a href="/fr/consultant-ia-bordeaux" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">Consultant IA Bordeaux</a></li>
-              <li><a href="/fr/financer-son-projet-ia" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">{fr ? 'Financer son projet IA' : 'Funding'}</a></li>
-              <li><a href="/fr/commerce-agentique" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">{fr ? 'Commerce agentique' : 'Agentic commerce'}</a></li>
-              <li><a href="/fr/livre" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">{fr ? 'Notre livre' : 'Our book'}</a></li>
+              {services.map((link) => (
+                <li key={link.href}>
+                  <Link href={`/${locale}${localize(link)}`} className={FOOTER_LINK_CLASS}>
+                    {fr ? link.labelFr : link.labelEn}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
           <div>
@@ -38,11 +70,15 @@ export default function SiteFooter({ locale = 'fr' }: { locale?: string }) {
               {fr ? 'Explorer' : 'Explore'}
             </h3>
             <ul className="flex list-none flex-col gap-3 text-sm">
-              <li><a href="/fr/blog" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">Blog</a></li>
-              <li><a href="/fr/about" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">{fr ? 'À propos' : 'About'}</a></li>
-              <li><a href={fr ? '/fr/book' : '/en/book'} className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">{fr ? 'Audit gratuit' : 'Free audit'}</a></li>
+              {explore.map((link) => (
+                <li key={link.href}>
+                  <Link href={`/${locale}${localize(link)}`} className={FOOTER_LINK_CLASS}>
+                    {fr ? link.labelFr : link.labelEn}
+                  </Link>
+                </li>
+              ))}
               <li>
-                <a href="https://www.linkedin.com/in/marchandcyril/" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors" rel="me noopener">
+                <a href="https://www.linkedin.com/in/marchandcyril/" className={FOOTER_LINK_CLASS} rel="me noopener">
                   LinkedIn
                 </a>
               </li>
@@ -50,7 +86,7 @@ export default function SiteFooter({ locale = 'fr' }: { locale?: string }) {
           </div>
         </div>
       </div>
-      <div className="border-t border-[#1e2a1e]/50 py-5 text-center text-xs text-[#7a756d]">
+      <div className="border-t border-[#1e2a1e]/50 py-5 text-center text-xs text-[#8a857d]">
         © {new Date().getFullYear()} ExpertsIA · Bordeaux, France
       </div>
     </footer>
