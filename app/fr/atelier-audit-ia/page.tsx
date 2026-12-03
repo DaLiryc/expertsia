@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import SiteNav from '@/components/SiteNav';
 import SiteFooter from '@/components/SiteFooter';
 import AtelierForm from '@/components/AtelierForm';
+import McpActionsLink from '@/components/McpActionsLink';
 
 export const metadata: Metadata = {
   title: 'Atelier IA gratuit · 45 minutes live pour PME | ExpertsIA',
@@ -167,6 +168,7 @@ const deroule = [
 export default function AtelierAuditIa() {
   return (
     <div className="min-h-screen bg-[#0a0f0a] text-[#f5f0e8]">
+      <McpActionsLink />
       <SiteNav locale="fr" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(eventJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />

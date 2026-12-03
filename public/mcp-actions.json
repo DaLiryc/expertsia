@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-10-08",
+  "updated": "2026-12-03",
   "site": {
     "name": "ExpertsIA",
     "url": "https://www.expertsia.dev",
@@ -71,6 +71,22 @@
         { "name": "url", "type": "string", "format": "uri", "required": true, "description": "Full URL of the site to tear down, max 2048 chars" }
       ],
       "notes": "First call without payment returns HTTP 402 with payment terms. Retry with the X-PAYMENT header after settling."
+    },
+    {
+      "id": "register-atelier",
+      "name": "Register for the free live AI workshop",
+      "description": "Register for the free 45-minute live ExpertsIA workshop for SME leaders: leave with your first profitable, costed and prioritised AI use case. Current session date and time are announced on https://www.expertsia.dev/fr/atelier-audit-ia. No account required.",
+      "method": "POST",
+      "url": "https://www.expertsia.dev/fr/atelier-audit-ia",
+      "api": {
+        "endpoint": "https://www.expertsia.dev/api/atelier",
+        "contentType": "application/json"
+      },
+      "parameters": [
+        { "name": "email", "type": "string", "format": "email", "required": true, "description": "Professional email used to send the confirmation and the join link" },
+        { "name": "name", "type": "string", "required": false, "description": "First name (optional)" }
+      ],
+      "notes": "The hidden website field must stay empty (anti-spam honeypot). Page locale: French."
     }
   ]
 }
