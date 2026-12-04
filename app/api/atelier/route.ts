@@ -82,16 +82,13 @@ export async function POST(request: Request) {
     const { error } = await resend.emails.send({
       from: 'ExpertsIA <onboarding@expertsia.dev>',
       to: [email],
-      subject: 'Votre place est réservée : atelier du mercredi 2 décembre, 12h30',
+      subject: 'Votre checklist : les 12 signaux IA (prochaine session bientôt)',
       html: `
         <div style="font-family:sans-serif;max-width:600px;margin:0 auto;background:#0a0f0a;color:#f5f0e8;padding:40px;">
-          <h1 style="color:#e07b39;font-size:22px;">Place réservée${firstName ? `, ${escapeHtml(firstName)}` : ''}</h1>
+          <h1 style="color:#e07b39;font-size:22px;">Inscription confirmée${firstName ? `, ${escapeHtml(firstName)}` : ''}</h1>
           <p style="font-size:16px;line-height:1.6;color:#d4cfc7;">
             <strong>Atelier live : trouvez votre premier cas d'usage IA rentable en 45 minutes.</strong><br>
-            Mercredi 2 décembre 2026, 12h30 à 13h15, en ligne.
-          </p>
-          <p style="font-size:16px;line-height:1.6;color:#d4cfc7;">
-            Le lien de connexion vous sera envoyé par email la veille de la session (mardi 1er décembre). Vous recevrez aussi un rappel le jour même.
+            Vous êtes sur la liste : vous serez parmi les premiers prévenus dès que la prochaine session est programmée.
           </p>
           <p style="font-size:16px;line-height:1.6;color:#d4cfc7;">
             En attendant, voici la checklist promise : <strong>les 12 signaux qu'une PME est prête pour l'IA</strong>.
@@ -141,8 +138,8 @@ export async function POST(request: Request) {
     const { error: notifyError } = await resend.emails.send({
       from: 'ExpertsIA <onboarding@expertsia.dev>',
       to: ['cyril@expertsia.dev'],
-      subject: `[Atelier] Inscription : ${email}${firstName ? ` (${firstName})` : ''}`,
-      html: `<p>Nouvelle inscription à l'atelier du 2 décembre.</p><p><strong>${escapeHtml(email)}</strong>${firstName ? ` · ${escapeHtml(firstName)}` : ''}</p>`,
+      subject: `[Atelier] Liste d'attente : ${email}${firstName ? ` (${firstName})` : ''}`,
+      html: `<p>Nouvelle inscription sur la liste d'attente de l'atelier (prochaine session, date non fixée).</p><p><strong>${escapeHtml(email)}</strong>${firstName ? ` · ${escapeHtml(firstName)}` : ''}</p>`,
     });
     if (notifyError) {
       console.error('Atelier owner notification error:', notifyError);

@@ -77,6 +77,16 @@ export const tarifsJsonLd = {
         offers: { '@type': 'Offer', price: '1200', priceCurrency: 'EUR' },
       },
     },
+    {
+      '@type': 'ListItem',
+      position: 5,
+      item: {
+        '@type': 'Service',
+        name: 'Audit agentic-ready',
+        description: 'Rendre votre API ou SaaS appelable et payable par les agents IA : endpoint x402, serveur MCP, balises WebMCP, openapi.json, registres. Rapport en 48 h.',
+        offers: { '@type': 'Offer', price: '490', priceCurrency: 'EUR' },
+      },
+    },
   ],
 };
 
@@ -131,6 +141,20 @@ const PACKS = [
       'Équipes : outils concrets sur VOS cas d\'usage',
       'Commerciaux / support : prompts et agents au quotidien',
       'Support pédagogique remis à chaque participant',
+    ],
+  },
+  {
+    id: 'agentic-ready',
+    name: 'Audit agentic-ready',
+    price: '490 € HT',
+    delay: 'Rapport en 48 h, mise en service en 2 à 4 semaines',
+    items: [
+      'Cartographie de votre API : ce qui est déjà appelable, ce qui manque',
+      'Modèle de paiement par appel (x402, USDC sur Base) et prix recommandé',
+      'Plan du serveur MCP : quelles exposer comme outils, avec quels droits',
+      'Actions WebMCP déclarables sur vos formulaires (signup, achat, réservation)',
+      'openapi.json à produire et registres où vous inscrire (x402scan, registres MCP)',
+      'Crédité sur la transformation si vous continuez avec nous',
     ],
   },
   {

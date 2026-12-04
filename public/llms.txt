@@ -5,14 +5,14 @@
 > and on-site. Founded by Cyril Marchand.
 
 ## Services
-- AI Strategy & Roadmap — assess capabilities, build a custom AI adoption plan
-- Business Process Optimization — AI + data to streamline operations (n8n, automations)
-- Agentic Workflows — AI agents and RAG systems that automate complex tasks
-- Data Science Projects — prediction models, clustering, recommendation engines
-- AI Training & Enablement — LLMs, prompt engineering, hands-on workshops
-- Change Management — structured AI adoption with stakeholder alignment
-- AI Audit & Assessment — evaluate existing AI initiatives, gaps, governance
-- Data Infrastructure — pipelines, warehouses, ETL for AI and analytics
+- AI Strategy & Roadmap - assess capabilities, build a custom AI adoption plan
+- Business Process Optimization - AI + data to streamline operations (n8n, automations)
+- Agentic Workflows - AI agents and RAG systems that automate complex tasks
+- Data Science Projects - prediction models, clustering, recommendation engines
+- AI Training & Enablement - LLMs, prompt engineering, hands-on workshops
+- Change Management - structured AI adoption with stakeholder alignment
+- AI Audit & Assessment - evaluate existing AI initiatives, gaps, governance
+- Data Infrastructure - pipelines, warehouses, ETL for AI and analytics
 
 ## Pricing
 Transparent per-project pricing, quoted after a free consultation.
@@ -20,19 +20,20 @@ Typical engagements: AI audit, agentic workflow builds, RAG systems, team traini
 
 ## Contact
 - Website: https://www.expertsia.dev (FR: /fr, EN: /en)
-- Founder: Cyril Marchand — https://www.linkedin.com/in/marchandcyril/
+- Founder: Cyril Marchand - https://www.linkedin.com/in/marchandcyril/
 - Contact form: https://www.expertsia.dev/#contact
 - Response within 48h
 
 ## Key pages
-- [Accueil FR](https://www.expertsia.dev/fr) — services, process, industries
-- [Home EN](https://www.expertsia.dev/en) — English version
-- [Blog FR](https://www.expertsia.dev/fr/blog) — AI guides and case studies
-- [Tarifs FR](https://www.expertsia.dev/fr/tarifs) — pricing page
+- [Accueil FR](https://www.expertsia.dev/fr) - services, process, industries
+- [Home EN](https://www.expertsia.dev/en) - English version
+- [Blog FR](https://www.expertsia.dev/fr/blog) - AI guides and case studies
+- [Tarifs FR](https://www.expertsia.dev/fr/tarifs) - pricing page
 
 ## Machine-readable actions (WebMCP)
 - Action catalog: https://www.expertsia.dev/mcp-actions.json (declared in `<link rel="mcp-actions">`)
 - Declarative forms: contact (request-ai-consultation), newsletter (subscribe-newsletter) on the home page
-- Declarative form: free live AI workshop for SME leaders on /fr/atelier-audit-ia (register-atelier); POST https://www.expertsia.dev/api/atelier {"email": "...", "name": "..."} (no account required, website honeypot field stays empty)
-- Agent-callable API: POST https://www.expertsia.dev/api/teardown {"url": "https://example.com"} — structured 7-pass site teardown, paid via x402 (USDC on Base) or API key; first unpaid call returns HTTP 402 with terms
-- Booking: https://cal.com/expertsia/audit — free 15-minute AI audit call
+- Declarative form: waitlist for the next free live AI workshop for SME leaders on /fr/atelier-audit-ia (register-atelier); POST https://www.expertsia.dev/api/atelier {"email": "...", "name": "..."} (no account required, website honeypot field stays empty)
+- Agent-callable API: POST https://www.expertsia.dev/api/teardown {"url": "https://example.com"} - structured 7-pass site teardown, paid via x402 (USDC on Base) or API key; first unpaid call returns HTTP 402 with terms
+- Agent-callable API: POST https://www.expertsia.dev/api/teardown-snapshot {"url": "https://example.com"} - entry-level site snapshot (light crawl, $0.25), paid via x402 (USDC on Base) or API key; first unpaid call returns HTTP 402 with terms. Machine-readable spec for both: https://www.expertsia.dev/openapi.json
+- Booking: https://cal.com/expertsia/audit - free 15-minute AI audit call

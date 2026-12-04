@@ -7,7 +7,7 @@ import McpActionsLink from '@/components/McpActionsLink';
 export const metadata: Metadata = {
   title: 'Atelier IA gratuit · 45 minutes live pour PME | ExpertsIA',
   description:
-    'Session live gratuite : repartez avec votre premier cas d\u2019usage IA rentable, chiffré et priorisé. 45 minutes, en ligne, pour dirigeants de PME. Mercredi 2 décembre 2026, 12h30.',
+    'Session live gratuite : repartez avec votre premier cas d\u2019usage IA rentable, chiffré et priorisé. 45 minutes, en ligne, pour dirigeants de PME. La prochaine session est en préparation : inscrivez-vous pour être prévenu en premier.',
   alternates: {
     canonical: 'https://www.expertsia.dev/fr/atelier-audit-ia',
     languages: {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Atelier IA gratuit · Votre premier cas d\u2019usage rentable en 45 minutes',
     description:
-      'Session live gratuite pour dirigeants de PME : méthode, exemples chiffrés, plan d\u2019action. Mercredi 2 décembre 2026, 12h30.',
+      'Session live gratuite pour dirigeants de PME : méthode, exemples chiffrés, plan d\u2019action. Prochaine session en préparation : inscrivez-vous pour être prévenu.',
     url: 'https://www.expertsia.dev/fr/atelier-audit-ia',
     siteName: 'ExpertsIA',
     type: 'website',
@@ -28,37 +28,13 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Atelier IA gratuit · 45 minutes live pour PME',
-    description: 'Votre premier cas d\u2019usage IA rentable, chiffré et priorisé. Mercredi 2 décembre, 12h30.',
+    description: 'Votre premier cas d\u2019usage IA rentable, chiffré et priorisé. Inscrivez-vous pour la prochaine session.',
   },
 };
 
-const eventJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Event',
-  name: 'Atelier live : trouvez votre premier cas d\u2019usage IA rentable en 45 minutes',
-  description:
-    'Session en ligne gratuite pour dirigeants de PME : méthode de sélection des cas d\u2019usage IA, exemples chiffrés réels, plan d\u2019action individuel.',
-  startDate: '2026-12-02T12:30:00+01:00',
-  endDate: '2026-12-02T13:15:00+01:00',
-  eventAttendanceMode: 'https://schema.org/OnlineEventAttendanceMode',
-  eventStatus: 'https://schema.org/EventScheduled',
-  location: {
-    '@type': 'VirtualLocation',
-    url: 'https://www.expertsia.dev/fr/atelier-audit-ia',
-  },
-  offers: {
-    '@type': 'Offer',
-    price: '0',
-    priceCurrency: 'EUR',
-    availability: 'https://schema.org/InStock',
-    url: 'https://www.expertsia.dev/fr/atelier-audit-ia',
-  },
-  organizer: {
-    '@type': 'Organization',
-    name: 'ExpertsIA',
-    url: 'https://www.expertsia.dev',
-  },
-};
+// Session du 2 décembre 2026 passée : le balisage Event (date passée + billetterie
+// ouverte) envoyait un signal faux aux moteurs et aux agents. Supprimé tant que la
+// prochaine date n'est pas fixée ; le FAQPage reste.
 
 const faqJsonLd = {
   '@context': 'https://schema.org',
@@ -170,19 +146,19 @@ export default function AtelierAuditIa() {
     <div className="min-h-screen bg-[#0a0f0a] text-[#f5f0e8]">
       <McpActionsLink />
       <SiteNav locale="fr" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(eventJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <main className="max-w-4xl mx-auto px-4 pt-16 pb-20">
         <section className="text-center">
           <span className="inline-block bg-[#111a11] border border-[#e07b39] text-[#e07b39] text-sm font-medium rounded-full px-4 py-1.5 mb-6">
-            Session live gratuite · 45 minutes · Places limitées
+            Session live gratuite · 45 minutes · Prochaine date en préparation
           </span>
           <h1 className="text-3xl sm:text-4xl font-bold leading-tight">
             Trouvez votre premier cas d&rsquo;usage IA rentable en 45 minutes
           </h1>
           <p className="text-[#d4cfc7] text-lg mt-5 max-w-2xl mx-auto">
-            Mercredi 2 décembre 2026, 12h30 à 13h15, en ligne. Pour dirigeants de PME, commerces et artisans.
+            Session précédente : mercredi 2 décembre 2026, 12h30 à 13h15. La prochaine est en préparation :
+            inscrivez-vous ci-dessous, vous serez prévenu en premier. Pour dirigeants de PME, commerces et artisans.
             Sans jargon technique : des processus, des heures gagnées et des euros.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
@@ -190,7 +166,7 @@ export default function AtelierAuditIa() {
               href="#inscription"
               className="bg-[#e07b39] text-[#0a0f0a] font-semibold rounded-lg px-8 py-3 hover:bg-[#c96a2e] transition-colors"
             >
-              Réserver ma place gratuite
+              Me prévenir de la prochaine session
             </a>
             <a
               href="/fr/tarifs"
@@ -283,10 +259,11 @@ export default function AtelierAuditIa() {
         </section>
 
         <section id="inscription" className="mt-16 scroll-mt-24">
-          <h2 className="text-2xl font-bold text-center">Réservez votre place</h2>
+          <h2 className="text-2xl font-bold text-center">Soyez prévenu de la prochaine session</h2>
           <p className="text-[#d4cfc7] text-center mt-3 max-w-xl mx-auto">
-            Mercredi 2 décembre 2026, 12h30 à 13h15. Session limitée à 25 participants pour garder du temps
-            pour vos questions.
+            45 minutes en ligne, limitée à 25 participants pour garder du temps pour vos questions.
+            Laissez votre email : vous recevez la checklist des 12 signaux dès maintenant, et la date
+            de la prochaine session en premier.
           </p>
           <div className="mt-8">
             <AtelierForm />

@@ -34,7 +34,8 @@ export default function AtelierForm() {
     return (
       <div className="bg-[#111a11] border border-[#2a3a2a] rounded-2xl p-6 max-w-xl mx-auto">
         <p className="text-[#e07b39] text-base font-medium">
-          C&rsquo;est noté. Vérifiez votre boîte mail : vous y trouvez le lien de la session et la checklist des 12 signaux.
+          C&rsquo;est noté. Vous recevez la checklist des 12 signaux par email, et vous serez prévenu en
+          premier dès que la prochaine session est programmée.
         </p>
         <p className="text-[#d4cfc7] text-sm mt-3">
           Un imprévu ? Répondez simplement à l&rsquo;email de confirmation.
@@ -48,7 +49,7 @@ export default function AtelierForm() {
       onSubmit={handleSubmit}
       className="bg-[#111a11] border border-[#2a3a2a] rounded-2xl p-6 max-w-xl mx-auto space-y-4"
       data-mcp-action="register-atelier"
-      data-mcp-description="Register for the free live ExpertsIA workshop: find your first profitable AI use case in 45 minutes. You receive the meeting link and a 12-signal readiness checklist by email."
+      data-mcp-description="Join the waitlist for the next free live ExpertsIA workshop: find your first profitable AI use case in 45 minutes. You receive the 12-signal readiness checklist by email and the next session date first."
       data-mcp-params='{"required": ["email"], "optional": ["name"]}'
     >
       <div className="flex flex-col sm:flex-row gap-3">
@@ -88,7 +89,7 @@ export default function AtelierForm() {
         disabled={status === 'submitting'}
         className="w-full bg-[#e07b39] text-[#0a0f0a] font-semibold rounded-lg px-6 py-3 hover:bg-[#c96a2e] transition-colors disabled:opacity-50"
       >
-        {status === 'submitting' ? 'Inscription en cours…' : 'Réserver ma place gratuite'}
+        {status === 'submitting' ? 'Inscription en cours…' : 'Je m’inscris pour la prochaine session'}
       </button>
       {status === 'error' && (
         <p className="text-[#d4cfc7] text-sm">
@@ -96,7 +97,8 @@ export default function AtelierForm() {
         </p>
       )}
       <p className="text-[#888] text-xs">
-        Session live de 45 minutes. Aucune carte demandée. Vous recevez le lien de connexion et la checklist par email.
+        Session live de 45 minutes. Aucune carte demandée. Checklist envoyée par email, date de la
+        prochaine session en premier.
       </p>
     </form>
   );

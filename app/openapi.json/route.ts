@@ -1,5 +1,5 @@
 /**
- * GET /openapi.json — machine-readable spec for the Expertsia agentic APIs.
+ * GET /openapi.json - machine-readable spec for the Expertsia agentic APIs.
  * x402 registries (x402scan and similar) auto-discover x402 resources from
  * this file, so keep the /api/teardown entry accurate.
  */
@@ -78,7 +78,7 @@ export async function GET(): Promise<Response> {
               },
             },
             "400": { description: "Invalid input or URL blocked (SSRF guard)." },
-            "402": { description: "Payment required — x402 terms in the payment-required response header." },
+            "402": { description: "Payment required - x402 terms in the payment-required response header." },
             "503": { description: "Endpoint not configured." },
           },
         },
@@ -111,7 +111,7 @@ export async function GET(): Promise<Response> {
           responses: {
             "200": { description: "Snapshot (structured JSON)." },
             "400": { description: "Invalid input or URL blocked (SSRF guard)." },
-            "402": { description: "Payment required — x402 terms." },
+            "402": { description: "Payment required - x402 terms." },
             "429": { description: "Rate limit exceeded." },
           },
         },
