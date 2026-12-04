@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "site": {
     "name": "ExpertsIA",
     "url": "https://www.expertsia.dev",
@@ -63,7 +63,7 @@
       },
       "payment": {
         "protocol": "x402",
-        "price": "$0.05 per call",
+        "price": "$4.90 per call",
         "network": "base",
         "fallback": "Authorization: Bearer <API key> for non-x402 integrations"
       },
@@ -73,9 +73,30 @@
       "notes": "First call without payment returns HTTP 402 with payment terms. Retry with the X-PAYMENT header after settling."
     },
     {
+      "id": "request-site-snapshot",
+      "name": "Request a paid AI site snapshot",
+      "description": "Agent-callable API: entry-level teardown snapshot of any website (light 3-page crawl, short structured output that points to the full teardown). Paid via the x402 protocol (USDC on Base) or with an API key.",
+      "method": "POST",
+      "url": "https://www.expertsia.dev/api/teardown-snapshot",
+      "api": {
+        "endpoint": "https://www.expertsia.dev/api/teardown-snapshot",
+        "contentType": "application/json"
+      },
+      "payment": {
+        "protocol": "x402",
+        "price": "$0.25 per call",
+        "network": "base",
+        "fallback": "Authorization: Bearer <API key> for non-x402 integrations"
+      },
+      "parameters": [
+        { "name": "url", "type": "string", "format": "uri", "required": true, "description": "Full URL of the site to snapshot, max 2048 chars" }
+      ],
+      "notes": "First call without payment returns HTTP 402 with payment terms. Retry with the X-PAYMENT header after settling. Machine-readable spec: https://www.expertsia.dev/openapi.json"
+    },
+    {
       "id": "register-atelier",
-      "name": "Register for the free live AI workshop",
-      "description": "Register for the free 45-minute live ExpertsIA workshop for SME leaders: leave with your first profitable, costed and prioritised AI use case. Current session date and time are announced on https://www.expertsia.dev/fr/atelier-audit-ia. No account required.",
+      "name": "Join the waitlist for the free live AI workshop",
+      "description": "Join the waitlist for the free 45-minute live ExpertsIA workshop for SME leaders: leave with your first profitable, costed and prioritised AI use case. You receive the 12-signal readiness checklist by email and the next session date first. No account required.",
       "method": "POST",
       "url": "https://www.expertsia.dev/fr/atelier-audit-ia",
       "api": {
@@ -83,7 +104,7 @@
         "contentType": "application/json"
       },
       "parameters": [
-        { "name": "email", "type": "string", "format": "email", "required": true, "description": "Professional email used to send the confirmation and the join link" },
+        { "name": "email", "type": "string", "format": "email", "required": true, "description": "Professional email used to send the checklist and the next session announcement" },
         { "name": "name", "type": "string", "required": false, "description": "First name (optional)" }
       ],
       "notes": "The hidden website field must stay empty (anti-spam honeypot). Page locale: French."
