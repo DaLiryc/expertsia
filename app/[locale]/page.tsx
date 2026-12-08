@@ -8,6 +8,7 @@ import Logo from '@/components/Logo';
 import MobileMenu from '@/components/MobileMenu';
 import ContactForm from '@/components/ContactForm';
 import NewsletterCapture from '@/components/NewsletterCapture';
+import Link from 'next/link';
 import { dictionaries, type Locale } from '@/lib/dictionaries';
 
 const serviceIcons = [Zap, RefreshCw, Bot, BarChart3, GraduationCap, TrendingUp, Search, Wrench];
@@ -21,7 +22,7 @@ const trustBadges = [
 
 // FAQ de la home (Microsoft AEO/GEO pilier 1+2) : visible en page ET exposee
 // en FAQPage schema. Les reponses reprennent les faits des pages tarifs.
-const homeFaq = {
+const homeFaq: Record<'fr' | 'en', { q: string; a: string; linkHref?: string; linkLabel?: string }[]> = {
   fr: [
     {
       q: 'Quels services propose ExpertsIA ?',
@@ -29,7 +30,9 @@ const homeFaq = {
     },
     {
       q: 'Combien coûte une mission ExpertsIA ?',
-      a: "L'audit IA démarre à 1 200 € HT, l'automatisation Starter à 2 500 € HT, le Pack Growth à 6 000 € HT. La formation est à partir de 1 500 € HT par jour. Tous les tarifs sont publics sur la page tarifs.",
+      a: "L'audit IA démarre à 1 200 € HT, l'automatisation Starter à 2 500 € HT, le Pack Growth à 6 000 € HT. La formation est à partir de 1 500 € HT par jour.",
+      linkHref: '/fr/tarifs',
+      linkLabel: 'Tous les tarifs sont publics, formule par formule',
     },
     {
       q: 'Où intervient ExpertsIA ?',
@@ -319,7 +322,18 @@ export default async function Home({
               <summary className="cursor-pointer font-semibold text-[#f5f0e8] list-none [&::-webkit-details-marker]:hidden">
                 <span className="text-[#e07b39] mr-2">→</span>{f.q}
               </summary>
-              <p className="mt-3 text-[#b8b3ab]">{f.a}</p>
+              <p className="mt-3 text-[#b8b3ab]">
+                {f.a}
+                {f.linkHref && f.linkLabel ? (
+                  <>
+                    {' '}
+                    <Link href={f.linkHref} className="text-[#e07b39] underline underline-offset-2 hover:underline">
+                      {f.linkLabel}
+                    </Link>
+                    .
+                  </>
+                ) : null}
+              </p>
             </details>
           ))}
         </div>

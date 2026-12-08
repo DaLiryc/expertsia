@@ -253,6 +253,10 @@ export default function AgenticReadyPage() {
             <p className='mt-4 text-sm text-[#b8b3ab]'>
               cyril@expertsia.dev · Bordeaux et toute la France, à distance
             </p>
+            <p className='mt-2 text-sm text-[#b8b3ab]'>
+              Le détail de chaque formule figure sur{' '}
+              <a href='/fr/tarifs' className='text-[#e07b39] hover:underline'>la page tarifs</a>.
+            </p>
           </section>
         </main>
         <SiteFooter locale='fr' />
