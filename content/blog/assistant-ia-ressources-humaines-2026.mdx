@@ -1,0 +1,97 @@
+---
+title: "Assistant IA ressources humaines : le guide pour votre service RH en 2026"
+description: "Votre service RH répond dix fois par jour aux mêmes questions sur les congés ou les notes de frais ? Un assistant IA branché à l'intranet répond aux salariés à partir de vos procédures RH, source citée. Calendrier, budget et décisions pour un déploiement en 2026."
+date: "2026-12-09"
+category: "Conseil"
+readingTime: "8 min"
+locale: "fr"
+author: "Cyril Marchand"
+---
+
+## Le service RH transformé en standard téléphonique
+
+La scène se répète dans la plupart des PME. Un salarié veut connaître son solde de congés. Un autre vient de s'arrêter et cherche la procédure à suivre. Une troisième monte son dossier de notes de frais et hésite sur la facture d'hôtel. Chacun écrit au service RH et attend. La réponse sort de la mémoire de celui qui répond, pas d'un document à jour, et deux salariés qui posent la même question reçoivent parfois deux réponses différentes. C'est le défaut que corrige un assistant IA pour les ressources humaines.
+
+Le pire moment reste l'arrivée d'un nouveau salarié. Vingt questions dans la première semaine : mutuelle, horaires, télétravail, notes de frais. Chaque réponse coupe un travail en cours, et le service passe sa journée à réciter ce que les documents disent déjà.
+
+Dans la pratique, le salarié pose sa question en français, dans Teams ou sur la page d'accueil de l'intranet. L'assistant cherche dans les procédures RH, la FAQ et les notes de service, puis répond avec le passage source sous les yeux. Quand le document n'existe pas, il le dit, et la question alimente la liste des mémos à rédiger. La mécanique derrière ce fonctionnement s'appelle le RAG : [comment un assistant IA retrouve l'information dans vos documents](/fr/blog/rag-decideurs-entreprise) l'explique sans jargon. Cet article reste sur le cas RH : quelles sources brancher, dans quel ordre, et à quel prix.
+
+## Ce que coûte l'interruption permanente
+
+Le calcul se fait avec vos propres chiffres, mais voici l'ordre de grandeur le plus courant. Un service RH de deux personnes, dans une PME de 120 salariés, interrompu dix fois par jour par des questions documentaires. Huit minutes par interruption, soit environ une heure vingt par jour. À 35 € de coût horaire chargé, ce temps représente environ 235 € par semaine, donc près de 10 800 € par an sur 46 semaines travaillées.
+
+Ce montant n'apparaît sur aucune ligne comptable. Il se paie en heures de RH qui auraient servi au recrutement, aux entretiens annuels ou au plan de formation. Et il ne compte pas le temps des 120 salariés qui attendent leur réponse, ni celui des managers qui répondent de mémoire et récitent une version périmée de la procédure de télétravail.
+
+La question n'est pas « faut-il digitaliser le service RH ». C'est « combien coûte encore une année d'attentes et de réponses de mémoire ».
+
+## Ce que change un assistant IA pour les ressources humaines
+
+Trois changements concrets, observés sur les déploiements :
+
+La réponse arrive avec sa source. Le salarié voit le passage de la note de service qui fonde la réponse, donc peut vérifier la date d'application. Le RH corrige le document fautif une fois, au lieu de corriger dix réponses données de mémoire. C'est la mécanique générale de [comment fonctionne un intranet avec assistant IA](/fr/blog/intranet-assistant-ia-entreprise-2026) : le portail interne devient une porte d'entrée, pas une arborescence à explorer.
+
+Les documents restent en place. Le SharePoint RH, le serveur de fichiers ou l'espace documentaire du SIRH conservent tout. L'assistant lit au moment de la question, avec les droits de la personne qui demande. Aucune migration, aucun double classement.
+
+Les trous de documentation deviennent visibles. Un intranet classique ne dit jamais ce que les salariés n'ont pas trouvé. L'assistant, si. Chaque question restée sans réponse documentaire pointe une procédure à écrire ou une note de service à mettre à jour.
+
+Un point de vocabulaire évite une déconvenue : un assistant qui répond n'est pas un agent qui saisit. Déposer une demande de congés, générer une attestation d'emploi ou préparer un contrat sont des tâches d'agent, avec des validations humaines aux bons endroits, comme le décrivent [les règles d'encadrement d'un agent IA en production](/fr/blog/agents-ia-production-2026). Commencez par l'assistant : il répond juste, et l'agent vient en deuxième vague sur des bases fiables.
+
+## Les décisions à prendre avant de lancer le chantier
+
+### Par où commencer : la documentation partagée, pas les dossiers individuels
+
+Le premier assistant porte sur la FAQ RH, les notes de service, les procédures d'onboarding, les modèles de courriers et les règles de notes de frais. Ces documents sont partagés par nature, et leur qualité décide de tout le reste. Les dossiers individuels, contrats et bulletins de salaire, viennent en deuxième vague, avec un cloisonnement strict par rôle et un tri préalable des documents périmés. C'est aussi la configuration qui rassure : aucune donnée personnelle n'est en jeu au premier mois.
+
+### La confidentialité, point sensible du RH
+
+Les données RH sont personnelles par définition, et le cadre se pose avant la première question. Le cloisonnement d'abord : un salarié n'interroge que la documentation partagée, jamais les dossiers de ses collègues. La conformité ensuite : hébergement européen, contrat de traitement chez le fournisseur d'API, inscription au registre RGPD. Et une précision que nous donnons systématiquement en rendez-vous : les documents du service ne servent pas à entraîner les modèles, ils sont lus au moment de la question, puis rien n'est conservé côté modèle. Le cadre technique complet figure dans [le guide de l'assistant IA branché sur les données internes](/fr/blog/assistant-ia-interne-entreprise-donnees-2026).
+
+### Le SIRH reste l'outil de production
+
+Un assistant IA ne remplace ni PayFit, ni Silae, ni Cegid RH. Le SIRH garde les salaires, les congés posés et les déclarations. L'assistant répond sur la documentation qui l'entoure : procédures, FAQ, notes de service, courriers types. Les sources qui changent souvent se synchronisent avec n8n ou Make sans intervention manuelle, pour que la réponse de mardi reflète la note publiée lundi.
+
+### Qui tient les documents à jour
+
+Un référent dans le service RH, pas au service informatique. Quelqu'un qui sait quand la mutuelle change et qui peut faire changer la note de service. C'est cette personne que la formation prépare à faire vivre l'outil sans prestataire.
+
+## Le calendrier d'une mission, semaine par semaine
+
+**J0. Journée de cadrage.** Qui cherche quoi, où, et combien de temps, relevé interruption par interruption. Cette journée produit les cas d'usage classés, les sources candidates et le périmètre du premier assistant. 1 200 € HT, déduits du déploiement si vous enchaînez.
+
+**S1. Cartographie des sources.** Inventaire écrit de la FAQ, des notes de service et des procédures : à jour ? complet ? utilisé ? Les documents périmés sortent du périmètre, les trous sont listés. C'est le livrable qui décide de la qualité des réponses.
+
+**S2 à S3. Premier assistant en test.** L'assistant tourne sur la documentation RH partagée, avec un groupe pilote de dix à quinze salariés. Leurs questions réelles alimentent le jeu de test. Fin de la formule Starter : 2 500 € HT, assistant livré, référent formé, documentation écrite.
+
+**S4 à S6. Montée en périmètre et intégration.** Connexion au canal Teams et à la page d'accueil SharePoint, ajout des sources suivantes, tests d'accès par rôle. C'est la formule Growth : 6 000 € HT.
+
+Basés à Bordeaux, nous intervenons dans toute la France, le plus souvent à distance : un assistant RH ne demande pas de présence quotidienne sur site. La formation des référents compte une journée à 1 500 € HT. Ensuite, deux formules d'accompagnement prennent le relais sans engagement : le suivi à 490 € HT par mois, ou le retainer d'évolution à partir de 1 200 € HT par mois. Les [montants à jour de chaque formule](/fr/tarifs) sont affichés publiquement.
+
+Le financement public peut couvrir une partie du chantier : [les aides publiques mobilisables sur un projet d'assistant RH](/fr/financer-son-projet-ia) se lisent en une soirée, et le programme « Osez l'IA » de Bpifrance peut prendre en charge jusqu'à 50 % du projet pour les PME éligibles.
+
+## Ce qui se mesure en fin de mission
+
+Une mission se termine avec des chiffres. Le nombre d'interruptions documentaires par jour dans le service RH, relevé avant le chantier puis au bout d'un mois d'usage, parce que c'est ce chiffre qui confronte la facture du chantier à la facture du statu quo. Le taux de réponses justes et complètes, vérifié sur le jeu de questions par les personnes qui connaissent les procédures. La liste des questions restées sans réponse documentaire, qui cartographie les procédures à rédiger.
+
+Nous n'annonçons pas de taux d'adoption à l'avance. Ce chiffre se mesure chez vous, sur vos questions, au bout de deux mois d'usage réel.
+
+## Par quoi commencer lundi matin
+
+Une journée suffit pour savoir si le chantier vaut le coup. Notez chaque interruption reçue par le service RH : l'heure, la question, et où se trouvait la réponse documentaire, si elle existe. En fin de journée, comptez le temps total passé à répondre, multipliez par votre coût horaire chargé, puis par 46 semaines. Si le total dépasse 1 200 €, la journée de cadrage se rembourse toute seule. Vérifiez enfin la date de mise à jour des dix procédures les plus demandées : plus d'un an de retard, et le tri documentaire passe avant l'assistant.
+
+## FAQ
+
+### Les bulletins de salaire et les contrats seront-ils consultables ?
+
+Ils peuvent l'être, mais pas au premier mois. La documentation partagée couvre déjà l'essentiel des questions quotidiennes, sans aucune donnée personnelle. Les dossiers individuels arrivent en deuxième vague, avec un cloisonnement par rôle : un manager n'interroge que les dossiers de son équipe, et le service RH seul accède au reste. L'hébergement européen, le contrat de traitement et le registre RGPD complètent le cadre.
+
+### L'assistant remplace-t-il PayFit, Silae ou notre SIRH ?
+
+Non. Le SIRH reste l'outil de production : salaires, congés, déclarations, dossiers du personnel. L'assistant répond sur la documentation qui l'entoure : procédures, FAQ, notes de service, courriers types. Beaucoup d'entreprises finissent avec les deux : le SIRH pour produire, l'assistant pour que chacun retrouve la règle applicable sans déranger le service RH.
+
+### Les managers vont-ils contourner le service RH ?
+
+Le contraire se produit le plus souvent. Aujourd'hui, un manager répond de mémoire, et sa réponse peut contredire la note de service en vigueur. Avec l'assistant, il cite la même source que le service RH, qui corrige le document s'il est faux. Le temps libéré retourne aux missions qui demandent un RH : recrutement ou formation.
+
+---
+
+*Une question sur votre service RH ? [Réservez un créneau de 30 minutes](https://cal.com/expertsia-audit) ou consultez [les tarifs détaillés](/fr/tarifs). Réponse sous 24h.*
