@@ -76,7 +76,7 @@ export default async function BlogPage({
       <SiteNav locale={locale} />
 
       <div className="max-w-4xl mx-auto px-10 py-20">
-        <p className="text-[#e07b39] font-semibold uppercase tracking-wide text-sm mb-3">
+        <p className="text-[#e07b39] font-semibold text-sm mb-3">
           {locale === 'fr' ? 'Ressources' : 'Resources'}
         </p>
         <h1 className="text-4xl font-bold mb-4 text-[#f5f0e8]">
@@ -117,7 +117,7 @@ export default async function BlogPage({
             </p>
             <Link
               href={`/${locale}#contact`}
-              className="inline-block mt-6 bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:-translate-y-0.5 transition-transform"
+              className="inline-block mt-6 bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:bg-[#c96a2e]"
             >
               {locale === 'fr' ? 'Audit Gratuit' : 'Free Audit'}
             </Link>
@@ -127,7 +127,7 @@ export default async function BlogPage({
             {posts.map((post) => (
               <article
                 key={post.slug}
-                className="bg-[#111a11] border border-[#2a3a2a] rounded-2xl p-8 hover:border-[#e07b39] transition-all"
+                className="bg-[#111a11] border border-[#2a3a2a] rounded-2xl p-8 hover:border-[#e07b39] transition-colors"
               >
                 <div className="flex items-center gap-3 mb-3 text-sm text-[#b8b3ab]">
                   <span className="text-[#e07b39] font-semibold">{post.category}</span>

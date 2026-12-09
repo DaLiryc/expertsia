@@ -161,7 +161,6 @@ export default async function Home({
         <div className="relative z-10">
           {/* Eyebrow */}
           <p className="inline-flex items-center gap-2 text-[#e07b39] text-xs md:text-sm font-medium mb-8 px-4 py-2 rounded-full border border-[#e07b39]/20 bg-[#e07b39]/5">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#e07b39] animate-pulse" />
             {locale === 'fr' ? 'Agence IA · France · Disponible sous 48h' : 'AI Agency · France · Available within 48h'}
           </p>
 
@@ -434,7 +433,7 @@ export default async function Home({
           </div>
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-[#8a857d]">{t.footer}</p>
-            <p className="text-xs text-[#5a554d] uppercase tracking-wider">
+            <p className="text-xs text-[#5a554d]">
               {locale === 'fr' ? 'Conçu avec précision' : 'Crafted with precision'}
             </p>
           </div>

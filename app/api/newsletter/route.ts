@@ -30,8 +30,8 @@ export async function POST(request: Request) {
       from: 'ExpertsIA <onboarding@expertsia.dev>',
       to: [email],
       subject: locale === 'fr'
-        ? 'Bienvenue dans La Veille IA Décideurs 🔥'
-        : 'Welcome to the ExpertsIA Newsletter 🔥',
+        ? 'Bienvenue dans La Veille IA Décideurs'
+        : 'Welcome to the ExpertsIA Newsletter',
       html: locale === 'fr'
         ? `
           <div style="font-family:sans-serif;max-width:600px;margin:0 auto;background:#0a0f0a;color:#f5f0e8;padding:40px;">

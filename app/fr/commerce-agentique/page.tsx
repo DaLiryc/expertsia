@@ -181,7 +181,6 @@ export default function CommerceAgentiquePage() {
           {/* Header */}
           <header className='mb-16'>
             <p className='inline-flex items-center gap-2 text-[#e07b39] text-xs md:text-sm font-medium mb-6 px-4 py-2 rounded-full border border-[#e07b39]/20 bg-[#e07b39]/5'>
-              <span className='w-1.5 h-1.5 rounded-full bg-[#e07b39]' />
               Commerce agentique · E-commerce · 2026
             </p>
             <h1 className='text-4xl md:text-5xl font-bold mb-6' style={{ letterSpacing: '-0.03em' }}>
@@ -193,7 +192,7 @@ export default function CommerceAgentiquePage() {
             <div className='mt-8 flex flex-wrap items-center gap-6'>
               <a
                 href='https://cal.com/expertsia-audit'
-                className='inline-block rounded-lg bg-[#e07b39] px-6 py-3 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition-transform'
+                className='inline-block rounded-lg bg-[#e07b39] px-6 py-3 font-semibold text-[#0a0f0a] hover:bg-[#c96a2e]'
               >
                 Réserver mon diagnostic →
               </a>
@@ -309,7 +308,7 @@ export default function CommerceAgentiquePage() {
             </p>
             <a
               href='https://cal.com/expertsia-audit'
-              className='inline-block bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:-translate-y-0.5 transition-transform'
+              className='inline-block bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:bg-[#c96a2e]'
             >
               Réserver mon diagnostic
             </a>

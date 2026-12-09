@@ -148,7 +148,7 @@ export default function ConsultantIaBordeauxPage() {
       <SiteNav locale="fr" />
       <div className="min-h-screen bg-[#0a0f0a] text-[#f5f0e8]">
         <main className="mx-auto max-w-4xl px-6 py-20">
-          <p className="text-[#e07b39] font-semibold uppercase tracking-wide text-sm">Bordeaux · Nouvelle-Aquitaine</p>
+          <p className="text-[#e07b39] font-semibold text-sm">Bordeaux · Nouvelle-Aquitaine</p>
           <h1 className="mt-3 text-4xl md:text-5xl font-bold leading-tight">
             Consultant IA à Bordeaux pour PME et ETI
           </h1>
@@ -176,7 +176,7 @@ export default function ConsultantIaBordeauxPage() {
               >
                 <div className="flex items-baseline justify-between gap-4">
                   <h3 className="text-lg font-semibold">{s.title}</h3>
-                  <span className="bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text text-sm font-semibold text-transparent whitespace-nowrap">{s.price}</span>
+                  <span className=" text-sm font-semibold text-[#e07b39] whitespace-nowrap">{s.price}</span>
                 </div>
                 <p className="mt-2 text-[#b8b3ab]">{s.text}</p>
               </a>
@@ -224,7 +224,7 @@ export default function ConsultantIaBordeauxPage() {
             </p>
             <a
               href="https://cal.com/expertsia-audit"
-              className="mt-6 inline-block rounded-lg bg-[#e07b39] px-8 py-3 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition-transform"
+              className="mt-6 inline-block rounded-lg bg-[#e07b39] px-8 py-3 font-semibold text-[#0a0f0a] hover:bg-[#c96a2e]"
             >
               Réserver un diagnostic gratuit
             </a>
@@ -253,7 +253,7 @@ export default function ConsultantIaBordeauxPage() {
             </p>
           </div>
           <div>
-            <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f5f0e8]">Contact</h3>
+            <h3 className="mb-4 text-xs font-semibold text-[#f5f0e8]">Contact</h3>
             <ul className="flex list-none flex-col gap-3 text-sm">
               <li>
                 <a href="mailto:cyril@expertsia.dev" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">cyril@expertsia.dev</a>
@@ -266,7 +266,7 @@ export default function ConsultantIaBordeauxPage() {
             </ul>
           </div>
           <div>
-            <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f5f0e8]">Explorer</h3>
+            <h3 className="mb-4 text-xs font-semibold text-[#f5f0e8]">Explorer</h3>
             <ul className="flex list-none flex-col gap-3 text-sm">
               <li><a href="/fr/tarifs" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">Tarifs</a></li>
               <li><a href="/fr/blog" className="text-[#b8b3ab] hover:text-[#e07b39] transition-colors">Blog</a></li>

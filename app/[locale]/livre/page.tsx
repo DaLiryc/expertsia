@@ -77,7 +77,7 @@ export default async function BookPage({
 
       {/* Hero */}
       <section className="relative px-6 md:px-10 pt-16 pb-16 md:pt-24 md:pb-20 max-w-4xl mx-auto text-center">
-        <p className="text-[#e07b39] font-medium text-sm tracking-widest uppercase mb-4">
+        <p className="text-[#e07b39] font-medium text-sm mb-4">
           {isFr ? 'Le livre est disponible' : 'The book is out now'}
         </p>
         <h1 className="text-4xl md:text-5xl font-bold text-[#f2efe7] leading-tight mb-6">
@@ -93,7 +93,6 @@ export default async function BookPage({
             : 'Save 10 hours a week, no tech skills required. 50 ready-to-use prompts, tailored to your trade.'}
         </p>
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#e07b39]/40 bg-[#e07b39]/10 mb-8">
-          <span className="w-2 h-2 rounded-full bg-[#e07b39] animate-pulse" />
           <span className="text-[#e07b39] text-sm font-medium">
             {isFr ? 'Offre de lancement : 2,99 € au lieu de 4,99 € (pendant 1 mois)' : 'Launch price: €2.99 instead of €4.99 (for 1 month)'}
           </span>

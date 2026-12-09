@@ -198,7 +198,7 @@ export default async function BlogPostPage({
           </p>
           <Link
             href={`/${locale}#contact`}
-            className="inline-block bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:-translate-y-0.5 transition-transform"
+            className="inline-block bg-[#e07b39] text-[#0a0f0a] px-8 py-[14px] rounded-lg font-semibold hover:bg-[#c96a2e]"
           >
             {locale === 'fr' ? 'Audit Gratuit' : 'Free Audit'}
           </Link>

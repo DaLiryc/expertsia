@@ -150,7 +150,7 @@ textarea:focus-visible {
   text-decoration: none;
   border: none;
   cursor: pointer;
-  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: background 0.25s, border-color 0.25s, box-shadow 0.25s;
   box-shadow: 0 0 0 0 var(--color-accent-glow);
   position: relative;
 }
@@ -160,10 +160,7 @@ textarea:focus-visible {
   }
 }
 .btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow:
-    0 8px 30px rgba(224, 123, 57, 0.3),
-    0 0 60px rgba(224, 123, 57, 0.12);
+  filter: brightness(1.08);
 }
 
 /* ============================
@@ -175,10 +172,7 @@ textarea:focus-visible {
   align-items: center;
 }
 .text-gradient-gold {
-  background: linear-gradient(135deg, #e07b39 0%, #d4a574 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #e07b39;
 }
 
 /* ============================
@@ -205,12 +199,12 @@ textarea:focus-visible {
   padding: 1.75rem 1.5rem;
   border-radius: 1rem;
   border: 1px solid var(--color-border);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
   overflow: hidden;
   cursor: default;
 }
 .service-card:hover {
-  transform: translateY(-6px);
+  del
   background: var(--color-card-hover);
   border-color: transparent;
   box-shadow:
@@ -244,10 +238,10 @@ textarea:focus-visible {
   border-radius: 0.75rem;
   border: 1px solid var(--color-border);
   text-align: center;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: border-color 0.3s, background 0.3s, box-shadow 0.3s;
 }
 .industry-card:hover {
-  transform: translateY(-4px);
+  del
   border-color: rgba(224, 123, 57, 0.3);
   background: rgba(21, 32, 21, 0.5);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
@@ -276,7 +270,7 @@ textarea {
   border: 1px solid var(--color-border) !important;
   border-radius: 1rem !important;
   color: var(--color-text) !important;
-  transition: all 0.2s ease !important;
+  transition: background 0.2s ease !important, border-color 0.2s ease !important, box-shadow 0.2s ease !important;
   font-family: inherit !important;
 }
 input[type="text"]:focus,
@@ -305,7 +299,7 @@ textarea::placeholder {
   color: var(--color-text);
   font-family: inherit;
   font-size: 0.9375rem;
-  transition: all 0.2s ease;
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 .form-input:focus {
   outline: none;

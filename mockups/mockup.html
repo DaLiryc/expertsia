@@ -84,12 +84,11 @@
             font-weight: 600;
             font-size: 1rem;
             cursor: pointer;
-            transition: all 0.3s;
+            transition: transform 0.3s, box-shadow 0.3s;
         }
 
         .cta-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 30px var(--accent-glow);
+            filter: brightness(1.1);
         }
 
         /* Hero Section */
@@ -105,10 +104,7 @@
             font-weight: 800;
             line-height: 1.2;
             margin-bottom: 20px;
-            background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-tertiary) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: var(--accent-primary);
         }
 
         .hero p {
@@ -199,13 +195,11 @@
             padding: 40px;
             border-radius: 16px;
             border: 1px solid var(--border);
-            transition: all 0.3s;
+            transition: border-color 0.3s, box-shadow 0.3s;
         }
 
         .service-card:hover {
-            transform: translateY(-5px);
             border-color: var(--accent-primary);
-            box-shadow: 0 20px 40px rgba(224, 123, 57, 0.1);
         }
 
         .service-icon {
@@ -296,12 +290,11 @@
             border-radius: 12px;
             text-align: center;
             border: 1px solid var(--border);
-            transition: all 0.3s;
+            transition: border-color 0.3s, background 0.3s;
         }
 
         .industry-tag:hover {
             border-color: var(--accent-primary);
-            transform: scale(1.05);
         }
 
         .industry-tag span {
@@ -351,7 +344,8 @@
 
         .contact-form input:focus,
         .contact-form textarea:focus {
-            outline: none;
+            outline: 2px solid var(--accent-primary);
+            outline-offset: 2px;
             border-color: var(--accent-primary);
         }
 
@@ -574,10 +568,10 @@
             <h2>Let's Talk About Your Needs</h2>
             <p>Ready to transform your business with AI? Get in touch for a free consultation.</p>
             <form class="contact-form" action="mailto:cyril@expertsia.dev" method="post" enctype="text/plain">
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <input type="text" placeholder="Company (Optional)">
-                <textarea placeholder="Tell us about your project or challenge..."></textarea>
+                <input type="text" aria-label='Your Name' placeholder="Your Name" required>
+                <input type="email" aria-label='Your Email' placeholder="Your Email" required>
+                <input type="text" aria-label='Company (Optional)' placeholder="Company (Optional)">
+                <textarea aria-label='Tell us about your project or challenge...' placeholder="Tell us about your project or challenge..."></textarea>
                 <button type="submit" class="cta-btn">Send Message</button>
             </form>
             <a href="https://www.linkedin.com/in/marchandcyril/" target="_blank" class="social-link">

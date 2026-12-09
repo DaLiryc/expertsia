@@ -233,7 +233,7 @@ export default function TarifsPage() {
       <SiteNav locale="fr" />
     <div className="min-h-screen bg-[#0a0f0a] text-[#f5f0e8]">
       <main className="mx-auto max-w-6xl px-6 py-20">
-        <p className="text-[#e07b39] font-semibold uppercase tracking-wide text-sm">Offres et tarifs</p>
+        <p className="text-[#e07b39] font-semibold text-sm">Offres et tarifs</p>
         <h1 className="mt-3 text-4xl md:text-5xl font-bold leading-tight">
           Des missions à durée définie, des livrables clairs, des résultats mesurables.
         </h1>
@@ -251,7 +251,7 @@ export default function TarifsPage() {
               key={p.id}
               className={`flex w-full flex-col rounded-2xl border p-8 md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] ${
                 p.popular
-                  ? 'border-[#e07b39] bg-[#111a11] shadow-lg shadow-[#e07b39]/10'
+                  ? 'border-[#e07b39] bg-[#111a11] shadow-lg/10'
                   : 'border-[#2a3a2a] bg-[#111a11]/60'
               }`}
             >
@@ -261,7 +261,7 @@ export default function TarifsPage() {
                 </span>
               )}
               <h2 className="text-xl font-bold text-[#f5f0e8]">{p.name}</h2>
-              <p className="mt-2 bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text text-2xl font-extrabold text-transparent">
+              <p className="mt-2 text-2xl font-extrabold text-[#e07b39]">
                 {p.price}
               </p>
               <p className="mt-1 text-sm text-[#b8b3ab]">{p.delay}</p>
@@ -274,7 +274,7 @@ export default function TarifsPage() {
               </ul>
               <a
                 href="https://cal.com/expertsia-audit"
-                className="mt-6 inline-block rounded-lg bg-[#e07b39] px-5 py-3 text-center font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition-transform"
+                className="mt-6 inline-block rounded-lg bg-[#e07b39] px-5 py-3 text-center font-semibold text-[#0a0f0a] hover:bg-[#c96a2e]"
               >
                 Réserver le diagnostic gratuit
               </a>
@@ -303,7 +303,7 @@ export default function TarifsPage() {
           </p>
           <a
             href="https://cal.com/expertsia-audit"
-            className="mt-6 inline-block rounded-lg bg-[#e07b39] px-6 py-3 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition-transform"
+            className="mt-6 inline-block rounded-lg bg-[#e07b39] px-6 py-3 font-semibold text-[#0a0f0a] hover:bg-[#c96a2e]"
           >
             Réserver mon diagnostic gratuit
           </a>

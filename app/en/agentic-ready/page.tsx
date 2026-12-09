@@ -111,7 +111,7 @@ export default function AgenticReadyPage() {
       <SiteNav locale='en' />
       <div className='min-h-screen bg-[#0a0f0a] text-[#f5f0e8]'>
         <main className='mx-auto max-w-6xl px-6 py-20'>
-          <p className='text-[#e07b39] font-semibold uppercase tracking-wide text-sm'>New revenue channel</p>
+          <p className='text-[#e07b39] font-semibold text-sm'>New revenue channel</p>
           <h1 className='mt-3 text-4xl md:text-5xl font-bold leading-tight'>
             AI agents already pay for API services. Is yours callable?
           </h1>
@@ -192,7 +192,7 @@ export default function AgenticReadyPage() {
           <div className='mt-14 grid gap-6 lg:grid-cols-2'>
             <div className='flex flex-col rounded-2xl border border-[#2a3a2a] bg-[#111a11]/60 p-8'>
               <h2 className='text-xl font-bold'>Step 1: Agent-ready audit</h2>
-              <p className='mt-2 text-2xl font-extrabold text-transparent bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text'>
+              <p className='mt-2 text-2xl font-extrabold text-[#e07b39]'>
                 €490 excl. VAT
               </p>
               <p className='mt-1 text-sm text-[#b8b3ab]'>Report delivered in 48 h</p>
@@ -204,9 +204,9 @@ export default function AgenticReadyPage() {
                 ))}
               </ul>
             </div>
-            <div className='flex flex-col rounded-2xl border border-[#e07b39] bg-[#111a11] p-8 shadow-lg shadow-[#e07b39]/10'>
+            <div className='flex flex-col rounded-2xl border border-[#e07b39] bg-[#111a11] p-8 shadow-lg/10'>
               <h2 className='text-xl font-bold'>Step 2: Agent-callable transformation</h2>
-              <p className='mt-2 text-2xl font-extrabold text-transparent bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text'>
+              <p className='mt-2 text-2xl font-extrabold text-[#e07b39]'>
                 from €2,000 excl. VAT
               </p>
               <p className='mt-1 text-sm text-[#b8b3ab]'>Delivery in 2 to 4 weeks depending on your infrastructure</p>
@@ -240,7 +240,7 @@ export default function AgenticReadyPage() {
             </p>
             <a
               href='mailto:cyril@expertsia.dev?subject=Agent-ready%20audit'
-              className='mt-6 inline-block rounded-lg bg-[#e07b39] px-8 py-4 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition-transform'
+              className='mt-6 inline-block rounded-lg bg-[#e07b39] px-8 py-4 font-semibold text-[#0a0f0a] hover:bg-[#c96a2e]'
             >
               Request the €490 audit
             </a>

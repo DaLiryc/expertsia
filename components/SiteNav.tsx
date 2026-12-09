@@ -60,7 +60,7 @@ export default function SiteNav({ locale = 'fr' }: { locale?: string }) {
           />
           <a
             href={`/${locale}/book`}
-            className="whitespace-nowrap rounded-lg bg-[#e07b39] px-5 py-2 text-sm font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition-transform"
+            className="whitespace-nowrap rounded-lg bg-[#e07b39] px-5 py-2 text-sm font-semibold text-[#0a0f0a] hover:bg-[#c96a2e]"
           >
             {fr ? 'Audit gratuit' : 'Free audit'}
           </a>

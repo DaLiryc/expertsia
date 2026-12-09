@@ -116,7 +116,7 @@ export default function AgenticReadyPage() {
       <SiteNav locale='fr' />
       <div className='min-h-screen bg-[#0a0f0a] text-[#f5f0e8]'>
         <main className='mx-auto max-w-6xl px-6 py-20'>
-          <p className='text-[#e07b39] font-semibold uppercase tracking-wide text-sm'>Nouveau canal de revenus</p>
+          <p className='text-[#e07b39] font-semibold text-sm'>Nouveau canal de revenus</p>
           <h1 className='mt-3 text-4xl md:text-5xl font-bold leading-tight'>
             Les agents IA paient déjà pour des services API. Le vôtre est-il appelable ?
           </h1>
@@ -198,7 +198,7 @@ export default function AgenticReadyPage() {
           <div className='mt-14 grid gap-6 lg:grid-cols-2'>
             <div className='flex flex-col rounded-2xl border border-[#2a3a2a] bg-[#111a11]/60 p-8'>
               <h2 className='text-xl font-bold'>Étape 1 : Audit agentic-ready</h2>
-              <p className='mt-2 text-2xl font-extrabold text-transparent bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text'>
+              <p className='mt-2 text-2xl font-extrabold text-[#e07b39]'>
                 490 € HT
               </p>
               <p className='mt-1 text-sm text-[#b8b3ab]'>Rapport remis en 48 h</p>
@@ -210,9 +210,9 @@ export default function AgenticReadyPage() {
                 ))}
               </ul>
             </div>
-            <div className='flex flex-col rounded-2xl border border-[#e07b39] bg-[#111a11] p-8 shadow-lg shadow-[#e07b39]/10'>
+            <div className='flex flex-col rounded-2xl border border-[#e07b39] bg-[#111a11] p-8 shadow-lg/10'>
               <h2 className='text-xl font-bold'>Étape 2 : Mise en agent-callable</h2>
-              <p className='mt-2 text-2xl font-extrabold text-transparent bg-gradient-to-r from-[#e07b39] to-[#d4a574] bg-clip-text'>
+              <p className='mt-2 text-2xl font-extrabold text-[#e07b39]'>
                 à partir de 2 000 € HT
               </p>
               <p className='mt-1 text-sm text-[#b8b3ab]'>Livraison en 2 à 4 semaines selon votre infrastructure</p>
@@ -246,7 +246,7 @@ export default function AgenticReadyPage() {
             </p>
             <a
               href='mailto:cyril@expertsia.dev?subject=Audit%20agentic-ready'
-              className='mt-6 inline-block rounded-lg bg-[#e07b39] px-8 py-4 font-semibold text-[#0a0f0a] hover:-translate-y-0.5 transition-transform'
+              className='mt-6 inline-block rounded-lg bg-[#e07b39] px-8 py-4 font-semibold text-[#0a0f0a] hover:bg-[#c96a2e]'
             >
               Demander l&rsquo;audit à 490 € HT
             </a>

@@ -52,7 +52,7 @@ export default function SiteFooter({ locale = 'fr' }: { locale?: string }) {
         </div>
         <div className="flex gap-14">
           <div>
-            <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f5f0e8]">
+            <h3 className="mb-4 text-xs font-semibold text-[#f5f0e8]">
               {fr ? 'Services' : 'Services'}
             </h3>
             <ul className="flex list-none flex-col gap-3 text-sm">
@@ -66,7 +66,7 @@ export default function SiteFooter({ locale = 'fr' }: { locale?: string }) {
             </ul>
           </div>
           <div>
-            <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f5f0e8]">
+            <h3 className="mb-4 text-xs font-semibold text-[#f5f0e8]">
               {fr ? 'Explorer' : 'Explore'}
             </h3>
             <ul className="flex list-none flex-col gap-3 text-sm">
