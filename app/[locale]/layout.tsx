@@ -1,7 +1,14 @@
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { dictionaries, type Locale } from '@/lib/dictionaries';
 
 const BASE_URL = 'https://www.expertsia.dev';
+
+// Only the locales from generateStaticParams may render this segment: an unknown
+// first segment (/zzz-nope) then misses the route entirely and gets the global
+// app/not-found.tsx (html lang="fr"), instead of the lang-less error shell a
+// notFound() thrown from this layout would produce.
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'fr' }];
@@ -54,6 +61,9 @@ export default async function LocaleLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  // Soft-404 guard: dynamicParams defaults to true, so any unknown path (/zzz-nope)
+  // matched [locale] and rendered the homepage with <html lang="zzz-nope"> (200).
+  if (!['en', 'fr'].includes(locale)) notFound();
   const dict = dictionaries[locale as Locale] || dictionaries.en;
 
   // Schema.org structured data
