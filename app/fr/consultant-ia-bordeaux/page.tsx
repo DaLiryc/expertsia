@@ -3,14 +3,14 @@ import SiteNav from '@/components/SiteNav';
 import McpActionsLink from '@/components/McpActionsLink';
 
 export const metadata: Metadata = {
-  title: 'Consultant IA à Bordeaux — PME et ETI | ExpertsIA',
+  title: 'Consultant IA à Bordeaux · PME et ETI | ExpertsIA',
   description:
     'Cyril Marchand, consultant IA basé à Bordeaux. Audit IA dès 1 200 € HT, automatisation de processus, agents IA et formation pour PME. Interventions sur site à Bordeaux et partout en France.',
   alternates: {
     canonical: 'https://www.expertsia.dev/fr/consultant-ia-bordeaux',
   },
   openGraph: {
-    title: 'Consultant IA à Bordeaux — PME et ETI | ExpertsIA',
+    title: 'Consultant IA à Bordeaux · PME et ETI | ExpertsIA',
     description:
       'Audit IA dès 1 200 € HT, automatisation, agents IA, formation. Basés à Bordeaux, interventions dans toute la France.',
     url: 'https://www.expertsia.dev/fr/consultant-ia-bordeaux',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Consultant IA à Bordeaux — PME et ETI | ExpertsIA',
+    title: 'Consultant IA à Bordeaux · PME et ETI | ExpertsIA',
     description: 'Audit IA dès 1 200 € HT, automatisation, agents IA. Bordeaux et toute la France.',
   },
 };

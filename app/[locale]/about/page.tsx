@@ -118,7 +118,7 @@ export default async function AboutPage({
         ['Type', 'Cabinet d’expertise IA indépendant'],
         ['Fondé', '2025'],
         ['Fondateur', 'Cyril Marchand'],
-        ['Localisation', 'Bordeaux, France — interventions dans toute la France'],
+        ['Localisation', 'Bordeaux, France · interventions dans toute la France'],
         ['Site web', BASE_URL],
         ['Offre principale', 'Audit IA, stratégie IA, automatisation de processus (n8n), agents IA et RAG, data science, formation'],
         ['Tarifs', 'Audit IA dès 1 200 € HT, automatisation dès 2 500 € HT, prix fixe'],
@@ -132,7 +132,7 @@ export default async function AboutPage({
         ['Type', 'Independent AI consultancy'],
         ['Founded', '2025'],
         ['Founder', 'Cyril Marchand'],
-        ['Headquarters', 'Bordeaux, France — serving clients across France'],
+        ['Headquarters', 'Bordeaux, France · serving clients across France'],
         ['Website', BASE_URL],
         ['Core Offering', 'AI audits, AI strategy, process automation (n8n), AI agents and RAG, data science, training'],
         ['Pricing', 'AI audits from €1,200, automation from €2,500, fixed price'],
@@ -221,11 +221,11 @@ export default async function AboutPage({
         </h2>
         <div className="mt-6 space-y-5 text-[#b8b3ab] leading-relaxed">
           <div>
-            <h3 className="font-semibold text-[#f0ede6]">Cyril Marchand — fondateur</h3>
+            <h3 className="font-semibold text-[#f0ede6]">Cyril Marchand, fondateur</h3>
             <p className="mt-1">
               {isFr
                 ? 'Opérateur e-commerce devenu expert IA. Cyril a construit et dirigé des boutiques en ligne avant d’automatiser ses propres opérations, puis de transformer ces systèmes en services pour d’autres entreprises. Il est l’auteur du livre « L’IA pour Commerçants et Artisans » et partage ses apprentissages sur le blog ExpertsIA.'
-                : 'E-commerce operator turned AI expert. Cyril built and ran online stores before automating his own operations — then turned those systems into services for other companies. He is the author of the book “L’IA pour Commerçants et Artisans” (AI for shopkeepers and tradespeople) and shares his learnings on the ExpertsIA blog.'}
+                : 'E-commerce operator turned AI expert. Cyril built and ran online stores before automating his own operations. Then he turned those systems into services for other companies. He is the author of the book “L’IA pour Commerçants et Artisans” (AI for shopkeepers and tradespeople) and shares his learnings on the ExpertsIA blog.'}
             </p>
           </div>
           <div>

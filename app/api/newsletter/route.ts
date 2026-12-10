@@ -56,7 +56,7 @@ export async function POST(request: Request) {
             </p>
             <hr style="border:none;border-top:1px solid #2a3a2a;margin:30px 0;">
             <p style="font-size:12px;color:#888;">
-              ExpertsIA — Automatisation IA pour PME.<br>
+              ExpertsIA · Automatisation IA pour PME.<br>
               Vous pouvez vous désinscrire à tout moment en répondant à cet email.
             </p>
           </div>
@@ -75,7 +75,7 @@ export async function POST(request: Request) {
             </p>
             <hr style="border:none;border-top:1px solid #2a3a2a;margin:30px 0;">
             <p style="font-size:12px;color:#888;">
-              ExpertsIA — AI Automation for Business.<br>
+              ExpertsIA · AI Automation for Business.<br>
               You can unsubscribe at any time by replying to this email.
             </p>
           </div>

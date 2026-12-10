@@ -86,7 +86,7 @@ export default async function BookingPage({
       {/* Hero */}
       <section className="relative px-6 md:px-10 pt-16 pb-12 md:pt-24 md:pb-16 max-w-4xl mx-auto text-center">
         <p className="text-[#e07b39] font-medium text-sm mb-4">
-          {isFr ? 'Audit gratuit — 30 minutes' : 'Free audit — 30 minutes'}
+          {isFr ? 'Audit gratuit · 30 minutes' : 'Free audit · 30 minutes'}
         </p>
         <h1 className="text-4xl md:text-5xl font-bold text-[#f2efe7] leading-tight mb-6">
           {isFr ? (

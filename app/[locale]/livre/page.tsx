@@ -16,7 +16,7 @@ export async function generateMetadata({
   return {
     title: isFr
       ? 'Le livre IA pour commerçants et artisans | ExpertsIA'
-      : 'AI for shop owners & tradespeople — the book | ExpertsIA',
+      : 'The AI book for shop owners & tradespeople | ExpertsIA',
     description: isFr
       ? 'Le guide pratique IA pour commerçants et artisans: 50 requêtes prêtes à l\'emploi, 5,5 à 7,5 heures récupérées par semaine. Disponible sur Amazon à 2,99 € pendant le lancement.'
       : 'The practical AI guide for shop owners and tradespeople: 50 ready-to-use prompts, 5.5 to 7.5 hours back every week. Now available on Amazon.',
@@ -123,7 +123,7 @@ export default async function BookPage({
               fr: 'Un mois de contenu en une après-midi',
               subFr: 'Posts, emails, fiches produits: générés puis corrigés par vous',
               en: 'A month of content in one afternoon',
-              subEn: 'Posts, emails, product sheets — generated then fixed by you',
+              subEn: 'Posts, emails, product sheets. Generated, then fixed by you.',
             },
             {
               fr: 'Vos devis et relances en minutes',
