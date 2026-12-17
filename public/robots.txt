@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-# AI crawlers — explicitly allowed for LLM discoverability (GEO)
+# AI crawlers: explicitly allowed for LLM discoverability (GEO)
 User-agent: GPTBot
 Allow: /
 
