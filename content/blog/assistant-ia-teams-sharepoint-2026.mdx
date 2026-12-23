@@ -1,0 +1,95 @@
+---
+title: "Assistant IA Teams et SharePoint : faire répondre une IA sur vos documents Microsoft 365 (2026)"
+description: "Vos procédures dorment dans SharePoint et personne ne les retrouve ? Un assistant IA branché à Teams répond aux équipes à partir de vos bibliothèques documentaires, source citée. Mécanisme, calendrier, budget 2026, et le calcul honnête face à la licence Copilot."
+date: "2026-12-23"
+category: "Conseil"
+readingTime: "8 min"
+locale: "fr"
+author: "Cyril Marchand"
+---
+
+## Le dossier existe, mais personne ne le retrouve
+
+Une entreprise équipée en Microsoft 365 range ses procédures, ses grilles de prix et ses comptes rendus dans SharePoint. Puis la question arrive sur Teams : quelle offre avons-nous faite à ce client l'an dernier, quelle est la procédure de retour marchandise, où est la version à jour du modèle de devis. La réponse existe dans une bibliothèque documentaire. Sauf que trois versions coexistent, que la bonne porte le nom le moins évident, et que celui qui l'a rédigée est parti en congés.
+
+Alors le salarié cherche dix minutes dans SharePoint, abandonne, et pose la question à un collègue sur Teams. La réponse arrive en deux minutes, mais elle sort de la mémoire de la personne interrogée, pas du document à jour. Six mois plus tard, l'ancienne grille de prix circule encore en pièce jointe, et personne ne sait laquelle fait foi.
+
+Un assistant IA Teams et SharePoint attaque ce problème par l'accès, pas par le rangement. Le salarié pose sa question en français dans Teams, comme il la poserait à un collègue. Il reçoit une réponse construite à partir des bibliothèques SharePoint de l'entreprise, avec le lien vers le document utilisé pour répondre. Les documents restent où ils sont. C'est la question qui change de forme.
+
+Deux repères avant d'entrer dans la mécanique, si vous envisagez le chantier plus largement : le guide semaine par semaine pour créer un intranet avec assistant IA décrit le socle complet, et le budget détaillé d'un intranet avec assistant IA chiffre chaque ligne avant de signer. Cet article reste centré sur l'environnement Microsoft 365, qui est le cas le plus fréquent dans les PME françaises.
+
+## Ce que coûte la situation actuelle
+
+Le calcul se fait avec vos propres chiffres, en trois multiplications. Comptez d'abord combien de questions documentaires tombent par semaine dans l'entreprise : demandes de procédure, recherche de modèle, vérification de version. Estimez ensuite le temps perdu par recherche ratée, dix à quinze minutes dans la plupart des organisations que nous auditons. Ajoutez l'interruption du collègue sollicité, qui perd le même temps et sort de sa tâche en cours.
+
+Vingt questions documentaires par semaine à douze minutes de recherche et d'interruption représentent huit heures de travail par semaine, soit près d'une journée complète. Ce chiffre n'est pas une statistique sectorielle, c'est une formule à appliquer à votre contexte réel. Le premier mois de mesure corrige l'estimation, dans un sens comme dans l'autre.
+
+## Copilot, ou la licence qui s'additionne à chaque siège
+
+Microsoft a sa réponse au problème : Microsoft 365 Copilot. Les prix publics, vérifiés sur la page tarifaire de Microsoft en décembre 2026, s'affichent par utilisateur et par mois, en engagement annuel. La licence Microsoft 365 Copilot coûte 26,00 euros HT par utilisateur et par mois pour les grandes organisations. La version Copilot Business, réservée aux organisations de trois cents utilisateurs au plus, coûte 18,20 euros HT par utilisateur et par mois, avec une offre de première année à 15,60 euros HT selon les périodes promotionnelles.
+
+Sur un effectif de vingt personnes, la licence Business représente 4 368 euros HT par an, reconduits chaque année. Sur trente personnes, 6 552 euros HT par an. Le Copilot Chat inclus dans Microsoft 365 reste utile pour rédiger et résumer, mais l'interrogation de vos bibliothèques internes avec source citée passe par la licence payante. Le coût suit donc la ligne des sièges, année après année.
+
+Cette licence fait beaucoup de choses : rédaction dans Word, analyse dans Excel, résumés dans Outlook. La question n'est pas de savoir si elle est bonne. La question est de savoir si votre besoin est de couvrir toute la suite bureautique, ou seulement de faire répondre une IA sur vos documents internes.
+
+## Ce que fait un assistant IA branché à Teams et SharePoint
+
+Un assistant dédié suit une logique différente : un coût de construction unique, puis un fonctionnement à effectif constant. La mécanique tient en quatre pièces.
+
+L'indexation d'abord. Les bibliothèques SharePoint choisies sont connectées par l'API Microsoft Graph, avec leurs droits d'accès. Chaque collaborateur ne reçoit des réponses qu'à partir des documents qu'il a déjà le droit de consulter. Un document réservé à la direction ne sort jamais dans une réponse adressée à un commercial.
+
+La plomberie ensuite. Un outil d'automatisation comme n8n ou Make relie SharePoint, le modèle de langage et Teams. Nous détaillons le choix entre ces deux outils dans notre comparatif n8n et Make pour l'automatisation en entreprise, le principe restant le même : des scénarios visibles, modifiables, qui n'enferment l'entreprise dans aucun fournisseur.
+
+Le modèle vient ensuite, hébergé selon votre contrainte : service cloud quand les documents peuvent y circuler, serveur dédié quand la confidentialité impose que rien ne quitte l'infrastructure de l'entreprise. Les deux configurations se défendent, le choix dépend de vos obligations, pas d'une mode.
+
+La mesure enfin. Chaque question posée, chaque réponse donnée, chaque source citée est enregistrée. Les questions sans réponse indiquent les trous de documentation à combler, ce qui améliore la base documentaire elle-même.
+
+## Le calendrier d'une mission, semaine par semaine
+
+Semaine 1 : audit des sources. Nous listons avec vous les bibliothèques les plus consultées, les droits d'accès existants, et les zones de documentation floues. Cet audit, facturé 1 200 euros HT s'il est pris seul, sert ensuite de cahier des charges.
+
+Semaines 2 et 3 : construction. Connexion des bibliothèques par l'API Graph, mise en place du pipeline d'indexation, branchement du canal Teams, et test avec une cinquantaine de questions réelles posées par vos équipes. La formule Starter, à 2 500 euros HT, couvre ce périmètre sur un environnement Microsoft 365.
+
+Semaine 4 : rodage. Les questions sans réponse révèlent les documents manquants ou périmés. Vos équipes corrigent la documentation, l'assistant devient plus juste à chaque passage.
+
+Semaines 5 et 6 : ouverture progressive et mesure. Un groupe pilote, puis l'effectif concerné. Le volume de questions traitées et le taux de réponses avec source validée donnent la base de mesure pour la suite.
+
+Quand plusieurs sources doivent être fédérées, ERP, ancien serveur de fichiers, outil de tickets, le périmètre passe en formule Growth, à 6 000 euros HT. Le calendrier s'allonge d'autant, avec les mêmes étapes.
+
+## Le calcul honnête : licence Copilot ou assistant dédié
+
+Posons les deux courbes côte à côte, en euros HT, sur vingt-quatre mois, avec les prix publics Microsoft et un hébergement dédié de l'ordre de 50 euros HT par mois.
+
+Dix utilisateurs : la licence Copilot Business coûte 4 368 euros sur deux ans. L'assistant dédié coûte environ 3 700 euros, construction et fonctionnement compris. L'écart reste mince.
+
+Vingt utilisateurs : la licence monte à 8 736 euros sur deux ans. L'assistant dédié reste à environ 3 700 euros. L'écart dépasse 5 000 euros.
+
+Trente utilisateurs : 13 104 euros côté licence, toujours environ 3 700 euros côté assistant. La courbe de la licence grimpe à chaque embauche, celle de l'assistant ne bouge pas.
+
+Le point de bascule se situe autour d'une dizaine d'utilisateurs. En dessous, et si l'usage visé est la bureautique complète, la licence Copilot est un choix raisonnable, entretenue par Microsoft, sans maintenance de votre côté. Au-dessus, et quand le besoin est concentré sur les documents internes, l'assistant dédié coûte moins et reste la propriété de l'entreprise.
+
+Il existe une troisième voie, fréquente en pratique : les deux. Des licences déjà achetées qui servent enfin, et un assistant métier pour les sources que Copilot ne voit pas. Si votre entreprise a déjà payé des sièges Copilot qui dorment, notre formation Copilot Microsoft 365 en entreprise montre comment mettre au travail des licences Copilot déjà payées avant de décider d'un chantier supplémentaire.
+
+## Par quoi commencer lundi matin
+
+Listez les cinq bibliothèques SharePoint les plus consultées, et notez qui demande quoi. Comptez une semaine de questions documentaires, avec le temps passé à chaque recherche ratée. Multipliez, vous aurez votre coût actuel, sans statistique sectorielle.
+
+Ensuite, réservez un créneau de trente minutes pour l'audit, ou consultez d'abord les formules et leurs tarifs 2026. L'audit ne vous engage pas au chantier. Il se termine par un avis net sur l'option la moins chère pour votre contexte, licence ou assistant dédié, même quand ce n'est pas la nôtre.
+
+## FAQ
+
+### Faut-il déplacer les documents hors de SharePoint ?
+
+Non. L'assistant interroge SharePoint par l'API Microsoft Graph au moment de la question, avec les droits d'accès de chaque utilisateur. Aucune migration, aucun duplicata à maintenir. Les documents restent gérés là où ils sont, par les équipes qui les mettent déjà à jour.
+
+### Les réponses de l'assistant sont-elles fiables ?
+
+Chaque réponse cite le document utilisé, avec un lien direct. La fiabilité dépend de la qualité de la base documentaire, pas du modèle : des procédures à jour donnent des réponses justes, des documents périmés donnent des réponses datées. Le premier mois de rodage sert précisément à repérer et à corriger les documents obsolètes révélés par les questions réelles. Une réponse sans source assez sûre vaut mieux signalée comme telle qu'inventée.
+
+### Quel budget prévoir pour un assistant IA Teams et SharePoint ?
+
+L'audit seul coûte 1 200 euros HT. La formule Starter, à 2 500 euros HT, couvre la connexion des bibliothèques SharePoint et le branchement Teams. La formule Growth, à 6 000 euros HT, prend en charge les environnements multi-sources. L'hébergement et la consommation d'API représentent de l'ordre de 50 euros HT par mois pour un site de vingt utilisateurs. Chaque formule avec son prix figure sur la page tarifs, affiché, sans surprise.
+
+---
+
+*Vos bibliothèques SharePoint méritent mieux qu'une barre de recherche à mots-clés ? [Réservez un créneau de 30 minutes](https://cal.com/expertsia-audit) ou consultez [le détail des formules et des tarifs 2026](/fr/tarifs). Réponse sous 24h.*
